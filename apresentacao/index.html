@@ -1517,13 +1517,6 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 @keyframes cueRing{0%{box-shadow:0 18px 30px -14px rgba(8,30,90,.5),0 0 0 0 rgba(var(--cue),.6)}70%{box-shadow:0 18px 30px -14px rgba(8,30,90,.5),0 0 0 30px rgba(var(--cue),0)}100%{box-shadow:0 18px 30px -14px rgba(8,30,90,.5),0 0 0 0 rgba(var(--cue),0)}}
 .op-act.cue > span:last-child{color:var(--ink)}
 .op-btn.cue.press{animation:press .45s ease,cueRing 1.5s ease-out .45s infinite}
-.op-tip{position:absolute;left:50%;top:calc(100% + 14px);translate:-50% 0;z-index:30;padding:10px 16px;border-radius:14px;background:var(--navy);color:#fff;font:800 19px/1 var(--body);letter-spacing:.02em;white-space:nowrap;box-shadow:0 14px 26px -12px rgba(8,30,90,.6);opacity:0;scale:.6;transition:opacity .3s,scale .45s cubic-bezier(.3,1.7,.5,1);pointer-events:none}
-.op-tip::after{content:"";position:absolute;left:50%;bottom:100%;margin-left:-9px;border:9px solid transparent;border-bottom-color:var(--navy)}
-.op-act.cue .op-tip{opacity:1;scale:1;animation:tipBob 1.2s ease-in-out .5s infinite}
-.op-act:nth-child(2) .op-tip{top:calc(100% + 26px)}
-@keyframes tipBob{0%,100%{translate:-50% 0}50%{translate:-50% 8px}}
-.op-act.cue-again .op-tip{animation:tipNudge .5s ease,tipBob 1.2s ease-in-out .5s infinite}
-@keyframes tipNudge{30%{scale:1.18}}
 .op-btn.nope-shake{animation:nopeShake .45s ease}
 @keyframes nopeShake{20%{translate:-10px 0}40%{translate:9px 0}60%{translate:-6px 0}80%{translate:4px 0}}
 .op-go{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:14px 26px;border-radius:999px;background:var(--brand);color:#fff;font:800 24px/1 var(--body);font-style:normal;opacity:0;scale:.7;transition:opacity .4s .5s,scale .5s cubic-bezier(.3,1.7,.5,1) .5s;--cue:36,74,162}
@@ -1628,13 +1621,13 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
       </div></div>
     </div>
     <div class="op-btns">
-      <div class="op-act" data-in="pop" data-in-d="1.5"><span class="op-tip" aria-hidden="true">clique aqui</span><span class="op-btn n" data-g="L" role="button" tabindex="0" aria-label="Não combina"><svg class="i"><use href="#x"/></svg></span><span>não combina</span></div>
-      <div class="op-act" data-in="pop" data-in-d="1.62"><span class="op-tip" aria-hidden="true">clique aqui</span><span class="op-btn s" data-g="U" role="button" tabindex="0" aria-label="Super like"><svg class="i"><use href="#star"/></svg></span><span>super like</span></div>
-      <div class="op-act" data-in="pop" data-in-d="1.74"><span class="op-tip" aria-hidden="true">clique aqui</span><span class="op-btn y" data-g="R" role="button" tabindex="0" aria-label="Curti"><svg class="i"><use href="#heart"/></svg></span><span>curti</span></div>
+      <div class="op-act" data-in="pop" data-in-d="1.5"><span class="op-btn n" data-g="L" role="button" tabindex="0" aria-label="Não combina"><svg class="i"><use href="#x"/></svg></span><span>não combina</span></div>
+      <div class="op-act" data-in="pop" data-in-d="1.62"><span class="op-btn s" data-g="U" role="button" tabindex="0" aria-label="Super like"><svg class="i"><use href="#star"/></svg></span><span>super like</span></div>
+      <div class="op-act" data-in="pop" data-in-d="1.74"><span class="op-btn y" data-g="R" role="button" tabindex="0" aria-label="Curti"><svg class="i"><use href="#heart"/></svg></span><span>curti</span></div>
     </div>
 
     <div class="notes">
-      <p class="cue">Parada, a tela fica balançando o primeiro card, ótima para o público que está chegando. O botão da vez pisca e mostra "clique aqui": não combina, curti, curti e, no card do CRM, super like. Clicar em outro botão não avança (ele só balança). A seta ou o passador também funcionam. No fim aparece "Ver o resultado": o próximo clique abre a tela de match.</p>
+      <p class="cue">Parada, a tela fica balançando o primeiro card, ótima para o público que está chegando. O botão da vez pisca com um anel: não combina, curti, curti e, no card do CRM, super like. Clicar em outro botão não avança (ele só balança). A seta ou o passador também funcionam. No fim aparece "Ver o resultado": o próximo clique abre a tela de match.</p>
       <p>"Bom dia, pessoal! Hoje a gente vai falar a língua dos aplicativos de relacionamento."</p>
       <p>"O primeiro perfil é 'mais uma apresentação sobre sistema'. Esse não combina com a gente."</p>
       <p>"Essa é a Carla. Ela é analista de inovação e precisa encontrar as pessoas certas para o seu evento. A Carla pode ser qualquer um de vocês."</p>
@@ -2827,8 +2820,7 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
     const act=e=>{if(e.type==='keydown'){if(e.key!=='Enter'&&e.key!==' ')return;e.preventDefault();}e.stopPropagation();b.blur();
       if(slides[cur]!==opSlide)return;
       if(step>=opSlide._max||b.dataset.g===OPA[step]){next();return;}
-      b.classList.remove('nope-shake');void b.offsetWidth;b.classList.add('nope-shake');
-      const c=opSlide.querySelector('.op-act.cue');if(c){c.classList.remove('cue-again');void c.offsetWidth;c.classList.add('cue-again');}};
+      b.classList.remove('nope-shake');void b.offsetWidth;b.classList.add('nope-shake');};
     b.addEventListener('click',act);b.addEventListener('keydown',act);
   });
   stage.addEventListener('click',e=>{if(e.target.closest('.vframe')||e.target.closest('.restart'))return;const r=stage.getBoundingClientRect();(e.clientX-r.left)<r.width*0.25?prev():next();});
