@@ -1507,6 +1507,28 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 .tw-r .v{font-size:23px;min-width:80px}
 .tw-tie{font-size:20px;white-space:normal}
 .tt-alert{background:linear-gradient(135deg,#e2415a,#b8243c)}
+
+/* ===== capa: qual botão clicar ===== */
+.s-open .op-btn{pointer-events:auto}
+.op-act{position:relative}
+.op-btn.cue{--cue:36,74,162;animation:cueRing 1.5s ease-out infinite}
+.op-btn.n.cue{--cue:255,90,110}
+.op-btn.s.cue{--cue:47,180,234}
+@keyframes cueRing{0%{box-shadow:0 18px 30px -14px rgba(8,30,90,.5),0 0 0 0 rgba(var(--cue),.6)}70%{box-shadow:0 18px 30px -14px rgba(8,30,90,.5),0 0 0 30px rgba(var(--cue),0)}100%{box-shadow:0 18px 30px -14px rgba(8,30,90,.5),0 0 0 0 rgba(var(--cue),0)}}
+.op-act.cue > span:last-child{color:var(--ink)}
+.op-btn.cue.press{animation:press .45s ease,cueRing 1.5s ease-out .45s infinite}
+.op-tip{position:absolute;left:50%;top:calc(100% + 14px);translate:-50% 0;z-index:30;padding:10px 16px;border-radius:14px;background:var(--navy);color:#fff;font:800 19px/1 var(--body);letter-spacing:.02em;white-space:nowrap;box-shadow:0 14px 26px -12px rgba(8,30,90,.6);opacity:0;scale:.6;transition:opacity .3s,scale .45s cubic-bezier(.3,1.7,.5,1);pointer-events:none}
+.op-tip::after{content:"";position:absolute;left:50%;bottom:100%;margin-left:-9px;border:9px solid transparent;border-bottom-color:var(--navy)}
+.op-act.cue .op-tip{opacity:1;scale:1;animation:tipBob 1.2s ease-in-out .5s infinite}
+.op-act:nth-child(2) .op-tip{top:calc(100% + 26px)}
+@keyframes tipBob{0%,100%{translate:-50% 0}50%{translate:-50% 8px}}
+.op-act.cue-again .op-tip{animation:tipNudge .5s ease,tipBob 1.2s ease-in-out .5s infinite}
+@keyframes tipNudge{30%{scale:1.18}}
+.op-btn.nope-shake{animation:nopeShake .45s ease}
+@keyframes nopeShake{20%{translate:-10px 0}40%{translate:9px 0}60%{translate:-6px 0}80%{translate:4px 0}}
+.op-go{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:14px 26px;border-radius:999px;background:var(--brand);color:#fff;font:800 24px/1 var(--body);font-style:normal;opacity:0;scale:.7;transition:opacity .4s .5s,scale .5s cubic-bezier(.3,1.7,.5,1) .5s;--cue:36,74,162}
+.op-go svg{font-size:22px}
+.op-done .op-go{opacity:1;scale:1;animation:cueRing 1.5s ease-out 1s infinite}
 </style>
 </head>
 <body>
@@ -1570,7 +1592,7 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
     </div>
 
     <div class="op-deck" id="opdeck">
-      <div class="op-empty"><svg class="i"><use href="#thumb"/></svg><b>Todos os perfis avaliados</b><span>Vamos ver o resultado?</span></div>
+      <div class="op-empty"><svg class="i"><use href="#thumb"/></svg><b>Todos os perfis avaliados</b><span>Vamos ver o resultado?</span><em class="op-go">Ver o resultado <svg class="i"><use href="#chev"/></svg></em></div>
       <div class="oc" data-g="L"><div class="oc-in">
         <div class="ph ph1"></div>
         <div class="bars"><i></i><i></i><i></i></div>
@@ -1606,13 +1628,13 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
       </div></div>
     </div>
     <div class="op-btns">
-      <div class="op-act" data-in="pop" data-in-d="1.5"><span class="op-btn n" data-g="L"><svg class="i"><use href="#x"/></svg></span><span>não combina</span></div>
-      <div class="op-act" data-in="pop" data-in-d="1.62"><span class="op-btn s" data-g="U"><svg class="i"><use href="#star"/></svg></span><span>super like</span></div>
-      <div class="op-act" data-in="pop" data-in-d="1.74"><span class="op-btn y" data-g="R"><svg class="i"><use href="#heart"/></svg></span><span>curti</span></div>
+      <div class="op-act" data-in="pop" data-in-d="1.5"><span class="op-tip" aria-hidden="true">clique aqui</span><span class="op-btn n" data-g="L" role="button" tabindex="0" aria-label="Não combina"><svg class="i"><use href="#x"/></svg></span><span>não combina</span></div>
+      <div class="op-act" data-in="pop" data-in-d="1.62"><span class="op-tip" aria-hidden="true">clique aqui</span><span class="op-btn s" data-g="U" role="button" tabindex="0" aria-label="Super like"><svg class="i"><use href="#star"/></svg></span><span>super like</span></div>
+      <div class="op-act" data-in="pop" data-in-d="1.74"><span class="op-tip" aria-hidden="true">clique aqui</span><span class="op-btn y" data-g="R" role="button" tabindex="0" aria-label="Curti"><svg class="i"><use href="#heart"/></svg></span><span>curti</span></div>
     </div>
 
     <div class="notes">
-      <p class="cue">Parada, a tela fica balançando o primeiro card, ótima para o público que está chegando. Cada clique desliza um card (não, curti, curti). No card do CRM, o super like: a estrela voa do botão até o card, explode em estrelas e o card sobe. O clique seguinte abre a tela de match.</p>
+      <p class="cue">Parada, a tela fica balançando o primeiro card, ótima para o público que está chegando. O botão da vez pisca e mostra "clique aqui": não combina, curti, curti e, no card do CRM, super like. Clicar em outro botão não avança (ele só balança). A seta ou o passador também funcionam. No fim aparece "Ver o resultado": o próximo clique abre a tela de match.</p>
       <p>"Bom dia, pessoal! Hoje a gente vai falar a língua dos aplicativos de relacionamento."</p>
       <p>"O primeiro perfil é 'mais uma apresentação sobre sistema'. Esse não combina com a gente."</p>
       <p>"Essa é a Carla. Ela é analista de inovação e precisa encontrar as pessoas certas para o seu evento. A Carla pode ser qualquer um de vocês."</p>
@@ -2567,7 +2589,9 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
     if(s===0)opCards[0].classList.add('hint');
     clearTimeout(opRender._t);
     if(dir===1&&!entering&&s>=2&&s<=3)setTimeout(()=>heartBurst(opSlide,1380,470,12,['#62e0ff','#ffffff','#8fdcff']),320);
-    opSlide.querySelector('.op-btn.s').classList.toggle('glow',s===3);
+    /* sinaliza para quem apresenta qual botão é o da vez */
+    opSlide.querySelectorAll('.op-btn').forEach(b=>{const on=s<4&&b.dataset.g===OPA[s];b.classList.toggle('cue',on);b.parentElement.classList.toggle('cue',on);});
+    opSlide.classList.toggle('op-done',s>=4);
     if(s===0)opCards[0].classList.add('hint');
     if(entering&&dir!==-1)opCards.forEach((c,i)=>{const inn=c.querySelector('.oc-in');try{inn.animate([{opacity:0,translate:'380px 520px',rotate:'28deg'},{opacity:1,translate:'0 0',rotate:'0deg'}],{duration:950,delay:(prevCur>=0?.35:.25)*1000+(3-i)*140+250,easing:'cubic-bezier(.22,.61,.36,1)',fill:'backwards'});}catch(e){}});
   }
@@ -2797,6 +2821,15 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
     else if(k==='a'||k==='A')toggleAuto();
     else if(k==='?'||k==='h'||k==='H')document.body.classList.toggle('show-help');
     else if(k==='Escape')document.body.classList.remove('show-help');
+  });
+  /* capa: o botão certo avança; o errado balança e o certo pisca de novo */
+  opSlide.querySelectorAll('.op-btn').forEach(b=>{
+    const act=e=>{if(e.type==='keydown'){if(e.key!=='Enter'&&e.key!==' ')return;e.preventDefault();}e.stopPropagation();b.blur();
+      if(slides[cur]!==opSlide)return;
+      if(step>=opSlide._max||b.dataset.g===OPA[step]){next();return;}
+      b.classList.remove('nope-shake');void b.offsetWidth;b.classList.add('nope-shake');
+      const c=opSlide.querySelector('.op-act.cue');if(c){c.classList.remove('cue-again');void c.offsetWidth;c.classList.add('cue-again');}};
+    b.addEventListener('click',act);b.addEventListener('keydown',act);
   });
   stage.addEventListener('click',e=>{if(e.target.closest('.vframe')||e.target.closest('.restart'))return;const r=stage.getBoundingClientRect();(e.clientX-r.left)<r.width*0.25?prev():next();});
   document.getElementById('help').addEventListener('click',()=>document.body.classList.remove('show-help'));
