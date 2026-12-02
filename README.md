@@ -1,6 +1,6 @@
-# Em Busca do Match Perfeito · Workshop de CRM
+# Em Busca do Match Perfeito · Workshop CRM
 
-Dinâmica no estilo Tinder para o workshop de CRM, publicada pelo GitHub Pages.
+Dinâmica no estilo Tinder para o Workshop CRM, publicada pelo GitHub Pages.
 
 - Jogo (QR Code dos participantes): https://nicollymcosta26-cyber.github.io/match-perfeito-crm/
 - Telão do ranking: https://nicollymcosta26-cyber.github.io/match-perfeito-crm/?tela=ranking
