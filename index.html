@@ -666,9 +666,6 @@ body.adm-body{background:#EAF3F8}
 .frozen-note b{font:800 20px/1.2 var(--f-display)}
 .frozen-note span{font:600 14.5px/1.45 var(--f-body);color:var(--ink)}
 /* telão */
-.bstats .hearts{background:rgba(255,90,110,.22);border:1px solid rgba(255,143,160,.55)}
-.bstats .hearts b{color:#FFB3BE;font-size:1.15em}
-.bstats .hearts.pop{animation:popc .6s cubic-bezier(.2,.9,.3,1.4)}
 .bstats .live.big.closing{background:#FFD36E;color:#5A3E00;animation:popc 1.2s ease-in-out infinite}
 .bstats .live.big.final{background:#fff;color:#0B3A8A}
 .board.frozen .bmain{display:none}
@@ -1521,7 +1518,8 @@ function listUpdater(container, {rowH = 64, skip = 0, max = 50, meId = null, mod
       el.querySelector('.pos').textContent = medal || (pos + 1) + 'º';
       const face = faceOf(r), rf = el.querySelector('.rface');
       if (rf._h !== face){ rf.innerHTML = face; rf._h = face; }
-      const status = r.lost ? '💔 deixou a Helena passar' : r.esg ? `⏱ tempo esgotado · ${ETAPA[r.etapa] || 'início'}` : r.etapa === 'fim' ? `${TIER_E[r.tier] || '✓'} terminou · ${fmtT(r.t)} decidindo${r.sup ? ' · ⭐' : ''}` : `<i class="livedot"></i> jogando · ${ETAPA[r.etapa] || 'início'}${r.sup ? ' · ⭐' : ''}`;
+      /* Status sem spoiler: fala só da situação da pessoa (jogando, terminou, tempo), nunca do conteúdo do jogo */
+      const status = r.lost ? '💔 fim de jogo' : r.esg ? `⏱ tempo esgotado · ${ETAPA[r.etapa] || 'início'}` : r.etapa === 'fim' ? `${TIER_E[r.tier] || '✓'} terminou · ${fmtT(r.t)} decidindo` : `<i class="livedot"></i> jogando · ${ETAPA[r.etapa] || 'início'}`;
       const body = mode === 'time'
         ? `<span class="rname"><b>${esc(r.nome)}${r.id === meId ? ' <em>você</em>' : ''}</b><small>${fmtP(r.pts)} pts · ${r.acertos} acertos</small></span><span class="rpts">${fmtT(r.t)}<small>decisão</small></span>`
         : `<span class="rname"><b>${esc(r.nome)}${r.id === meId ? ' <em>você</em>' : ''}</b><small>${status}</small></span><span class="rpts">${fmtP(r.pts)}<small>pts</small></span>`;
@@ -2327,7 +2325,7 @@ VIEWS.board = () => {
   const joinUrl = location.origin + location.pathname.replace(/index\.html$/, '') + (SALA !== 'principal' ? `?sala=${encodeURIComponent(SALA)}` : '');
   app.innerHTML = `<section class="screen board">${floaters(18, 5)}
     <header class="bhead"><div class="blogo">${LOGO}</div>
-      <div class="bstats"><span class="live big" id="blive"><i class="livedot"></i> AO VIVO</span><span id="stn">0 participantes</span><span id="stp">0 jogando</span><span id="stf">0 terminaram</span><span class="hearts" id="sth" hidden></span></div></header>
+      <div class="bstats"><span class="live big" id="blive"><i class="livedot"></i> AO VIVO</span><span id="stn">0 participantes</span><span id="stp">0 jogando</span><span id="stf">0 terminaram</span></div></header>
     <div class="bfreeze" id="bfz" hidden>
       <div class="fzl"><span class="eyebrow">Reta final</span><h1>Placar congelado</h1><p>As posições ficam em segredo até o fim da contagem. Quem ainda está jogando, corre!</p><div class="fzclock" id="fzc" role="timer">0:00</div></div>
       <div class="fzr"><h3>Ainda jogando <b id="fzn">0</b></h3><div class="fzchips" id="fzp"></div><p class="fzdone"><b id="fzd">0</b> já terminaram</p></div>
@@ -2367,7 +2365,7 @@ VIEWS.board = () => {
   };
   raf = requestAnimationFrame(roll);
   /* FINAL: retrato do placar tirado quando a contagem zera; depois disso o telão não muda mais */
-  let L = [], F = [], pk = '', fk = '', lastData = null, FINAL = null, FF = [], sawClosing = false, hearts = 0, liveMode = '';
+  let L = [], F = [], pk = '', fk = '', lastData = null, FINAL = null, FF = [], sawClosing = false, liveMode = '';
   const setLive = m => {
     if (m === liveMode) return; liveMode = m;
     const b = $('#blive');
@@ -2382,11 +2380,6 @@ VIEWS.board = () => {
     $('#stn').textContent = `${L.length} participante${L.length === 1 ? '' : 's'}`;
     $('#stp').textContent = FINAL ? `${L.filter(r => r.esg).length} no tempo esgotado` : `${playing.length} jogando`;
     $('#stf').textContent = `${L.filter(r => r.etapa === 'fim').length} terminaram`;
-    const lostN = L.filter(r => r.lost).length, sth = $('#sth');
-    sth.hidden = !lostN;
-    sth.innerHTML = `💔 <b>${lostN}</b> ${lostN === 1 ? 'deixou' : 'deixaram'} a Helena passar`;
-    if (lostN > hearts){ sth.classList.remove('pop'); void sth.offsetWidth; sth.classList.add('pop'); }
-    hearts = lostN;
     const W = L.filter(r => !r.lost);
     const k = W.slice(0, 3).map(r => `${r.id}:${r.pts}:${r.etapa}:${r.nome}:${r.t}`).join('|');
     if (k !== pk){ pk = k; $('#pod').innerHTML = podiumHTML(W); }
