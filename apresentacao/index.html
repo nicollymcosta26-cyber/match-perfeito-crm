@@ -2095,6 +2095,50 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 .s-n26 .n6-dgn span{display:block;margin-top:8px;font:800 24px/1.1 var(--body);color:var(--navy)}
 .s-n26 .n6-dg > small{padding-left:34px;border-left:2px dashed #d5e2f2;font:600 19px/1.35 var(--body);color:var(--muted)}
 .s-n26 .n6-dg > small b{display:block;color:var(--brand);font-weight:800;margin-bottom:2px}
+
+/* grandes números 2026: a trilha da Carla */
+.s-n26 .y6-head{position:absolute;left:120px;top:146px;width:1680px;display:flex;flex-direction:column;gap:18px}
+.s-n26 .y6-head h2{font-size:70px;line-height:1.02}
+.s-n26 .y6-track{position:absolute;left:276px;width:1368px;top:352px;height:8px;border-radius:9px;background:rgba(143,220,255,.18)}
+.s-n26 .y6-fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:9px;background:linear-gradient(90deg,#2fb4ea,#8fdcff);transition:width .9s cubic-bezier(.4,0,.2,1)}
+.s-n26 .y6-dot{position:absolute;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:#0f2a66;border:4px solid rgba(143,220,255,.45);transition:background .4s .5s,border-color .4s .5s}
+.s-n26 .d1{left:0}.s-n26 .d2{left:25%}.s-n26 .d3{left:50%}.s-n26 .d4{left:75%}.s-n26 .d5{left:100%}
+.s-n26.ge1 .d1,.s-n26.ge2 .d2,.s-n26.ge3 .d3,.s-n26.ge4 .d4,.s-n26.ge5 .d5{background:#8fdcff;border-color:#fff}
+.s-n26 .y6-tok{position:absolute;top:50%;left:0;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;overflow:hidden;background:#fff;border:4px solid #fff;box-shadow:0 0 0 4px #2fb4ea,0 16px 30px -12px rgba(0,0,0,.6);opacity:0;transition:left .9s cubic-bezier(.4,0,.2,1),opacity .4s;z-index:2}
+.s-n26 .y6-tok svg{width:100%;height:100%;display:block}
+.s-n26.ge1 .y6-tok{opacity:1}
+.s-n26.ge2 .y6-fill{width:25%}.s-n26.ge2 .y6-tok{left:25%}
+.s-n26.ge3 .y6-fill{width:50%}.s-n26.ge3 .y6-tok{left:50%}
+.s-n26.ge4 .y6-fill{width:75%}.s-n26.ge4 .y6-tok{left:75%}
+.s-n26.ge5 .y6-fill{width:100%}.s-n26.ge5 .y6-tok{left:100%}
+.s-n26 .y6-row{position:absolute;left:120px;right:120px;top:412px;display:grid;grid-template-columns:repeat(5,1fr);gap:30px}
+.s-n26 .y6-c{height:480px;padding:22px 24px 24px;border-radius:28px;background:rgba(255,255,255,.08);border:1.5px solid rgba(143,220,255,.28);display:flex;flex-direction:column}
+.s-n26 .y6-c > small{font:800 17px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#8fdcff}
+.s-n26 .y6-ic{margin-top:16px;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;background:rgba(143,220,255,.16);color:#8fdcff}
+.s-n26 .y6-ic svg{width:30px;height:30px;fill:currentColor}
+.s-n26 .y6-c > b{margin-top:18px;font:800 66px/.95 var(--display);letter-spacing:-.04em;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.s-n26 .y6-c > b em{font-style:normal;font-size:.55em;letter-spacing:-.01em}
+.s-n26 .y6-l{margin-top:10px;font:800 25px/1.15 var(--body);color:#fff}
+.s-n26 .y6-tick{font-style:normal;color:#5fd0ff;letter-spacing:-.12em;margin-left:4px}
+.s-n26 .y6-c > p{margin-top:10px;font:600 19px/1.35 var(--body);color:#b9d3f2}
+.s-n26 .y6-c > p strong{color:#fff}
+.s-n26 .y6-bar{margin-top:auto;display:flex;gap:3px;height:14px}
+.s-n26 .y6-bar i{display:block;height:100%;width:0;border-radius:5px;background:var(--c);transition:width 1s cubic-bezier(.3,.7,.2,1) .7s}
+.s-n26 .y6-c.on .y6-bar i{width:var(--w)}
+.s-n26 .y6-c > p.y6-ent{margin-top:10px;font-size:17px;color:#8fdcff}
+.s-n26 .y6-c.hl{background:#fff;border-color:transparent;box-shadow:0 30px 60px -24px rgba(0,0,0,.6),0 0 0 6px rgba(95,208,255,.3)}
+.s-n26 .y6-c.hl > small{color:var(--brand)}
+.s-n26 .y6-c.hl .y6-ic{background:var(--ice);color:var(--brand)}
+.s-n26 .y6-c.hl > b{color:var(--brand)}
+.s-n26 .y6-c.hl .y6-l{color:var(--navy)}
+.s-n26 .y6-c.hl > p{color:var(--muted)}.s-n26 .y6-c.hl > p strong{color:var(--navy)}
+.s-n26 .y6-end{position:absolute;left:0;right:0;bottom:40px;margin:0 auto;width:max-content;display:flex;align-items:center;gap:16px;padding:10px 30px 10px 10px;border-radius:999px;background:#fff;color:var(--navy);font:600 27px/1 var(--body);box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.s-n26 .y6-end b{color:var(--brand);font-weight:800}
+.s-n26 .y6-rob{width:58px;height:58px;border-radius:50%;overflow:hidden;background:#e8f2ff;display:block}
+.s-n26 .y6-rob svg{width:100%;height:100%;display:block}
+.s-n26 .y6-seen{font:800 26px/1 var(--body);letter-spacing:-.14em;color:#5fd0ff;padding-right:4px}
+.s-n26 .y6-c > p.y6-sub{margin-top:auto;padding-top:12px;border-top:1.5px dashed rgba(143,220,255,.3);font-size:18px;color:#8fdcff}
+.s-n26 .y6-c{height:460px}
 </style>
 </head>
 <body>
@@ -2514,41 +2558,28 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 
   <!-- 09a RESULTADOS DE 2026 -->
   <section class="slide bg-navy s-n26" data-stage="2" data-hud="dark" data-act="Grandes números · 2026">
-    <div class="n6-head">
+    <div class="y6-head">
       <div class="kicker">Grandes números · 2026</div>
-      <h2>O que esse processo gerou em 2026</h2>
+      <h2>Agora, multiplique a história da Carla por 195</h2>
     </div>
-    <div class="n6-hero" data-step="1">
-      <b class="n6-big" data-count="195">195</b>
-      <span class="n6-u">campanhas</span>
-      <div class="n6-ent">
-        <small>Por entidade</small>
-        <div class="n6-bar"><i style="--w:67.18%;--c:#1b3a94;--k:0"></i><i style="--w:14.36%;--c:#2f7fe0;--k:1"></i><i style="--w:12.82%;--c:#2fb4ea;--k:2"></i><i style="--w:5.64%;--c:#8fdcff;--k:3"></i></div>
-        <ul class="n6-leg"><li style="--c:#1b3a94"><b>CNI</b><span>131</span></li><li style="--c:#2f7fe0"><b>SENAI</b><span>28</span></li><li style="--c:#2fb4ea"><b>SESI</b><span>25</span></li><li style="--c:#8fdcff"><b>IEL</b><span>11</span></li></ul>
-      </div>
+    <div class="y6-track" aria-hidden="true"><i class="y6-fill"></i><span class="y6-dot d1"></span><span class="y6-dot d2"></span><span class="y6-dot d3"></span><span class="y6-dot d4"></span><span class="y6-dot d5"></span><span class="y6-tok" data-avatar="carla"></span></div>
+    <div class="y6-row">
+      <div class="y6-c" data-step="1"><small>1 · O convite</small><span class="y6-ic"><svg class="i"><use href="#cal"/></svg></span><b data-count="195">195</b><span class="y6-l">campanhas</span><p>195 histórias como a da Carla</p><div class="y6-bar"><i style="--w:67.18%;--c:#5fd0ff"></i><i style="--w:14.36%;--c:#2fb4ea"></i><i style="--w:12.82%;--c:#8fdcff"></i><i style="--w:5.64%;--c:#cfeeff"></i></div><p class="y6-ent">CNI 131 · SENAI 28 · SESI 25 · IEL 11</p></div>
+      <div class="y6-c" data-step="2"><small>2 · As mensagens</small><span class="y6-ic"><svg class="i"><use href="#mail"/></svg></span><b><span data-count="1.27" data-dec="2">1,27</span><em> mi</em></b><span class="y6-l">envios</span><p>convites, lembretes e confirmações: 1.271.505 no total</p></div>
+      <div class="y6-c" data-step="3"><small>3 · Os Robertos</small><span class="y6-ic"><svg class="i"><use href="#group"/></svg></span><b data-count="78130">78.130</b><span class="y6-l">pessoas diferentes</span><p>contatos únicos</p><p class="y6-sub">273.159 contatos mobilizados: em média, 3,5 campanhas por pessoa</p></div>
+      <div class="y6-c" data-step="4"><small>4 · Visualizou</small><span class="y6-ic y6-seen">✓✓</span><b><span data-count="42.9" data-dec="1">42,9</span><em>%</em></b><span class="y6-l">abriram a mensagem</span><p>taxa de abertura média: mais de 4 em cada 10</p></div>
+      <div class="y6-c hl" data-step="5" data-a="pop"><small>5 · Deu match</small><span class="y6-ic"><svg class="i"><use href="#thumb"/></svg></span><b data-count="35787">35.787</b><span class="y6-l">disseram “vou!”</span><p>confirmações de presença em <strong>85 eventos</strong>, de qualquer origem · meta de diagnóstico de leads</p></div>
     </div>
-    <div class="n6-grid">
-      <div class="n6-t" data-step="2" style="--d:0s"><b data-count="1271505">1.271.505</b><span>envios</span><small>contatos nos disparos</small></div>
-      <div class="n6-t" data-step="2" style="--d:.25s"><b data-count="273159">273.159</b><span>contatos mobilizados</span><small>somando todas as campanhas</small></div>
-      <div class="n6-t" data-step="2" style="--d:.5s"><b data-count="78130">78.130</b><span>contatos únicos</span><small>pessoas diferentes</small></div>
-      <div class="n6-t hl" data-step="3" data-a="pop"><div class="n6-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="tr" cx="60" cy="60" r="52"/><circle class="vl" cx="60" cy="60" r="52"/></svg></div><b><span data-count="42.9" data-dec="1">42,9</span><small>%</small></b><span>taxa de abertura média</span><small>mais de 4 em cada 10 abrem</small></div>
-      <div class="n6-t n6-dg" data-step="4" data-a="pop">
-        <div class="n6-dgn"><b data-count="35787">35.787</b><span>confirmações de presença</span></div>
-        <div class="n6-dgn"><b data-count="85">85</b><span>eventos distintos</span></div>
-        <small><b>Meta de diagnóstico de leads.</b> Todos os formulários de confirmação de presença em eventos, de qualquer origem.</small>
-      </div>
-    </div>
+    <div class="y6-end" data-step="6"><span class="y6-rob" data-avatar="roberto"></span><span><b>E o Roberto?</b> A Carla quer que ele seja o próximo a dizer “vou!”.</span></div>
     <div class="notes">
-      <p>"E quando a gente junta a mensuração de todas as campanhas do ano? Olhem o que esse processo gerou em 2026."</p>
-      <p class="cue">Clique 1: as campanhas e a divisão por entidade.</p>
-      <p>"Em 2026, foram 195 campanhas. A maior parte da CNI, 131, e também do SENAI, 28, do SESI, 25, e do IEL, 11."</p>
-      <p class="cue">Clique 2: envios, contatos mobilizados e contatos únicos, um depois do outro.</p>
-      <p>"Essas campanhas somaram 1.271.505 envios. Foram 273.159 contatos mobilizados, de 78.130 contatos únicos. O mesmo contato aparece em mais de uma campanha, e cada campanha tem mais de um disparo: convite, lembrete, confirmação. Por isso os envios passam de um milhão."</p>
-      <p class="cue">Clique 3: a taxa de abertura.</p>
-      <p>"E a taxa de abertura média foi de 42,9%: mais de quatro em cada dez pessoas abrem o que a gente envia. Isso é o resultado de falar a coisa certa com a pessoa certa."</p>
-      <p class="cue">Clique 4: as confirmações de presença, da meta de diagnóstico de leads.</p>
-      <p>"E o resultado que mais importa para a Carla: gente confirmando presença. Somando todos os formulários de confirmação de presença em eventos, de qualquer origem, foram 35.787 registros, em 85 eventos diferentes. É a nossa meta de diagnóstico de leads: cada confirmação vira informação no CRM."</p>
-      <p>"Mas essas 195 campanhas não são todas iguais."</p>
+      <p class="cue">Um clique por estação: a Carla anda pela trilha e cada número aparece. É a mesma jornada do slide 9, agora somando o ano inteiro.</p>
+      <p>"E se a gente multiplicar a história da Carla pelo ano inteiro? Em 2026, foram 195 campanhas: 195 histórias como a da Carla. A maior parte da CNI, 131, e também do SENAI, 28, do SESI, 25, e do IEL, 11."</p>
+      <p>"Essas campanhas mandaram 1,27 milhão de mensagens: convites, lembretes, confirmações. Exatamente 1.271.505 envios."</p>
+      <p>"Do outro lado, 78.130 pessoas diferentes: 78 mil Robertos. Como muitos aparecem em mais de uma campanha, somamos 273.159 contatos mobilizados: em média, cada pessoa entrou em três ou quatro campanhas no ano."</p>
+      <p>"E eles visualizaram: a taxa de abertura média foi de 42,9%. Mais de quatro em cada dez abrem o que a gente envia."</p>
+      <p>"E o mais importante: 35.787 pessoas disseram 'vou!'. São as confirmações de presença em 85 eventos, contando todos os formulários de confirmação, de qualquer origem. É a nossa meta de diagnóstico de leads."</p>
+      <p class="cue">Último clique: o Roberto.</p>
+      <p>"E o Roberto? A Carla quer que ele seja o próximo a dizer 'vou'. Mas essas 195 campanhas não são todas iguais."</p>
     </div>
   </section>
 
@@ -2577,7 +2608,7 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
   <section class="slide bg-sky s-n26b" data-stage="2" data-hud="light" data-act="O que mais mobilizou">
     <div class="n7-head">
       <div class="kicker">Tipos e temas · 2026</div>
-      <h2>O que mais mobilizou em 2026</h2>
+      <h2>O que mais deu match em 2026</h2>
     </div>
     <div class="n7-card n7-type" data-step="1">
       <div class="n7-k">Campanhas por tipo</div>
