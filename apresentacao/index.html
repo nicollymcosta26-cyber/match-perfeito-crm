@@ -2080,6 +2080,21 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 .s-tqcr .cr-chip.warn{background:#ffe3e7;color:#9b1c30}
 .s-tqcr .cr-stk{right:-58px;top:84px}
 .s-tqcr .cr-stk{top:auto;bottom:-20px;right:-44px}
+
+/* grandes números 2026 com o diagnóstico de leads */
+.s-n26 .n6-hero{top:330px;height:650px}
+.s-n26 .n6-grid{top:330px;height:650px;grid-template-rows:1fr 1fr 1fr;gap:22px}
+.s-n26 .n6-t{padding:18px 30px}
+.s-n26 .n6-t > b{font-size:70px}
+.s-n26 .n6-t > span{margin-top:8px;font-size:26px}
+.s-n26 .n6-t > small{margin-top:4px;font-size:19px}
+.s-n26 .n6-ring{top:22px;right:24px;width:96px;height:96px}
+.s-n26 .n6-t.hl > small{font-size:19px}
+.s-n26 .n6-dg{grid-column:1 / -1;display:grid;grid-template-columns:auto auto 1fr;align-items:center;column-gap:40px;background:#fff;border-color:transparent;box-shadow:0 30px 60px -24px rgba(0,0,0,.55),0 0 0 6px rgba(95,208,255,.22)}
+.s-n26 .n6-dgn b{display:block;font:800 70px/.95 var(--display);letter-spacing:-.04em;color:var(--brand);font-variant-numeric:tabular-nums}
+.s-n26 .n6-dgn span{display:block;margin-top:8px;font:800 24px/1.1 var(--body);color:var(--navy)}
+.s-n26 .n6-dg > small{padding-left:34px;border-left:2px dashed #d5e2f2;font:600 19px/1.35 var(--body);color:var(--muted)}
+.s-n26 .n6-dg > small b{display:block;color:var(--brand);font-weight:800;margin-bottom:2px}
 </style>
 </head>
 <body>
@@ -2407,7 +2422,7 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
   </section>
 
   <!-- 07 GRANDES NÚMEROS: DADOS COM ROSTO (VISUAL) -->
-  <section class="slide bg-navy s-nums" data-stage="1" data-hud="dark" data-act="Grandes números">
+  <section class="slide bg-navy s-nums" data-stage="1" data-hud="dark" data-act="Grandes números · 1.000 maiores">
     <div class="gn-head">
       <div class="kicker">Quem são os Robertos da nossa base</div>
       <h2>Relacionamento com quem move a economia brasileira</h2>
@@ -2498,9 +2513,9 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
   </section>
 
   <!-- 09a RESULTADOS DE 2026 -->
-  <section class="slide bg-navy s-n26" data-stage="2" data-hud="dark" data-act="Resultados de 2026">
+  <section class="slide bg-navy s-n26" data-stage="2" data-hud="dark" data-act="Grandes números · 2026">
     <div class="n6-head">
-      <div class="kicker">Mensuração · todas as campanhas</div>
+      <div class="kicker">Grandes números · 2026</div>
       <h2>O que esse processo gerou em 2026</h2>
     </div>
     <div class="n6-hero" data-step="1">
@@ -2517,6 +2532,11 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
       <div class="n6-t" data-step="2" style="--d:.25s"><b data-count="273159">273.159</b><span>contatos mobilizados</span><small>somando todas as campanhas</small></div>
       <div class="n6-t" data-step="2" style="--d:.5s"><b data-count="78130">78.130</b><span>contatos únicos</span><small>pessoas diferentes</small></div>
       <div class="n6-t hl" data-step="3" data-a="pop"><div class="n6-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="tr" cx="60" cy="60" r="52"/><circle class="vl" cx="60" cy="60" r="52"/></svg></div><b><span data-count="42.9" data-dec="1">42,9</span><small>%</small></b><span>taxa de abertura média</span><small>mais de 4 em cada 10 abrem</small></div>
+      <div class="n6-t n6-dg" data-step="4" data-a="pop">
+        <div class="n6-dgn"><b data-count="35787">35.787</b><span>confirmações de presença</span></div>
+        <div class="n6-dgn"><b data-count="85">85</b><span>eventos distintos</span></div>
+        <small><b>Meta de diagnóstico de leads.</b> Todos os formulários de confirmação de presença em eventos, de qualquer origem.</small>
+      </div>
     </div>
     <div class="notes">
       <p>"E quando a gente junta a mensuração de todas as campanhas do ano? Olhem o que esse processo gerou em 2026."</p>
@@ -2526,6 +2546,8 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
       <p>"Essas campanhas somaram 1.271.505 envios. Foram 273.159 contatos mobilizados, de 78.130 contatos únicos. O mesmo contato aparece em mais de uma campanha, e cada campanha tem mais de um disparo: convite, lembrete, confirmação. Por isso os envios passam de um milhão."</p>
       <p class="cue">Clique 3: a taxa de abertura.</p>
       <p>"E a taxa de abertura média foi de 42,9%: mais de quatro em cada dez pessoas abrem o que a gente envia. Isso é o resultado de falar a coisa certa com a pessoa certa."</p>
+      <p class="cue">Clique 4: as confirmações de presença, da meta de diagnóstico de leads.</p>
+      <p>"E o resultado que mais importa para a Carla: gente confirmando presença. Somando todos os formulários de confirmação de presença em eventos, de qualquer origem, foram 35.787 registros, em 85 eventos diferentes. É a nossa meta de diagnóstico de leads: cada confirmação vira informação no CRM."</p>
       <p>"Mas essas 195 campanhas não são todas iguais."</p>
     </div>
   </section>
@@ -2795,39 +2817,8 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
       <p>"Entre os grupos, o campeão foi o dos inscritos no Congresso de Inovação de 2023, com 4.288 contatos. Em segundo, a lista de contatos inativos do Rel. Mercado, com 3.353. Em terceiro, os Representantes de Inovação, com 2.118. Reparem: inovação, o tema do evento da Carla, aparece de novo."</p>
       <p class="cue">Clique 3: o público prioritário.</p>
       <p>"E um destaque: o MEI, a Mobilização Empresarial pela Inovação, público prioritário no nosso mapa, ganhou 1.076 contatos qualificados."</p>
-      <p>"E tem outra fonte que mantém a nossa base viva."</p>
-      <p class="cue">Se perguntarem: MANT-0472, MANT-0420, MANT-0401 e MANT-0379 (MEI). A base é de 20.035 contatos únicos qualificados.</p>
-    </div>
-  </section>
-
-  <!-- 15a DIAGNÓSTICO DE LEADS -->
-  <section class="slide bg-navy s-diag" data-stage="3" data-hud="dark" data-act="Diagnóstico de leads">
-    <div class="dg-left">
-      <div class="kicker">Meta de diagnóstico de leads</div>
-      <h2>Cada confirmação de presença vira informação.</h2>
-      <p class="dg-lead">Todo formulário de confirmação de presença em evento gera um registro no CRM. Somados, eles mostram quem se interessa pelos nossos eventos.</p>
-      <div class="dg-form" data-step="1">
-        <div class="dg-fh"><svg class="i"><use href="#cal"/></svg><b>Confirmação de presença</b></div>
-        <div class="dg-fl"><span>Nome</span><i style="--w:72%"></i></div>
-        <div class="dg-fl"><span>Empresa</span><i style="--w:56%"></i></div>
-        <div class="dg-fl"><span>Cargo</span><i style="--w:64%"></i></div>
-        <div class="dg-btn"><span class="a">Confirmar presença</span><span class="b"><svg class="i"><use href="#check"/></svg>Presença confirmada</span></div>
-        <span class="dg-chip">+1 registro no CRM</span>
-      </div>
-    </div>
-    <div class="dg-right">
-      <div class="dg-big" data-step="2"><b data-count="35787">35.787</b><span>registros</span><small>de confirmação de presença em eventos</small></div>
-      <div class="dg-ev" data-step="3"><b data-count="85">85</b><div><span>eventos distintos</span><small>em média, 421 registros por evento</small></div></div>
-    </div>
-    <div class="dg-src">Consideramos todos os formulários criados para confirmar presença em eventos, independentemente da origem.</div>
-    <div class="notes">
-      <p class="cue">Marcador no alto: ainda na etapa 3. A telequalificação atualiza quem já está na base; aqui, a base também cresce a cada evento.</p>
-      <p>"E tem outra fonte que mantém a nossa base viva: os formulários de confirmação de presença em eventos. É a nossa meta de diagnóstico de leads."</p>
-      <p class="cue">Clique 1: o formulário é confirmado e vira um registro no CRM.</p>
-      <p>"Cada vez que alguém confirma presença num evento, o formulário gera um registro no CRM. Consideramos todos os formulários criados para confirmar presença em eventos, de qualquer origem."</p>
-      <p class="cue">Clique 2: os registros. Clique 3: os eventos.</p>
-      <p>"Em 2026, foram 35.787 registros, de 85 eventos diferentes: em média, mais de 400 registros por evento. Cada registro mostra quem se interessa pelos nossos eventos e ajuda a manter os perfis em dia."</p>
       <p class="cue">Gancho para o próximo slide: "E, com o Roberto atualizado, olha o que fica possível…"</p>
+      <p class="cue">Se perguntarem: MANT-0472, MANT-0420, MANT-0401 e MANT-0379 (MEI). A base é de 20.035 contatos únicos qualificados.</p>
     </div>
   </section>
 
