@@ -854,7 +854,7 @@ kbd{font:700 20px/1 var(--body);padding:8px 12px;border-radius:10px;background:#
 /* ===== slide 5: degraus ===== */
 .s-manif .stairs{bottom:80px;height:540px}
 .s-manif .stair{justify-content:flex-start;gap:16px;padding:26px 28px}
-.s-manif .stair:nth-child(1){height:252px}.s-manif .stair:nth-child(2){height:348px}.s-manif .stair:nth-child(3){height:444px}.s-manif .stair:nth-child(4){height:540px}
+.s-manif .stair:nth-child(1){height:300px}.s-manif .stair:nth-child(2){height:380px}.s-manif .stair:nth-child(3){height:460px}.s-manif .stair:nth-child(4){height:540px}
 .s-manif .stair b{font:800 36px/1.08 var(--display);letter-spacing:-.02em;text-wrap:balance}
 .si{width:64px;height:64px;border-radius:50%;background:var(--ice);color:var(--brand);display:grid;place-items:center;font-size:32px;flex:none}
 .stair:nth-child(4) .si{background:rgba(255,255,255,.2);color:#fff}
@@ -1870,6 +1870,10 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 .s-rank .pt-cap{position:absolute;left:-40px;bottom:-34px;display:flex;align-items:center;gap:16px;padding:16px 26px 16px 18px;border-radius:22px;background:var(--navy);color:#cfe6ff;font:500 21px/1.3 var(--body);box-shadow:0 30px 50px -24px rgba(0,0,0,.6)}
 .s-rank .pt-cap b{display:block;font:800 24px/1.15 var(--display);color:#fff;margin-bottom:2px}
 .s-rank .pt-cap .ic{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--sky),var(--brand));color:#fff;font-size:26px}
+
+/* ===== Um novo olhar: degraus com exemplo ===== */
+.s-manif .stair p{font:600 21px/1.3 var(--body);color:var(--muted);text-wrap:balance}
+.s-manif .stair:nth-child(4) p{color:rgba(255,255,255,.88)}
 </style>
 </head>
 <body>
@@ -2163,13 +2167,36 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
     <div class="node" data-step="2" data-a="right" style="--d:0.0s;left:1320px;top:362px;--fd:-.6s"><span class="ic"><svg class="i"><use href="#shield"/></svg></span><div><b>Governança</b><span>as regras do aplicativo, que mantêm tudo confiável.</span></div></div>
     <div class="node" data-step="2" data-a="right" style="--d:0.3s;left:1320px;top:562px;--fd:-1.8s"><span class="ic"><svg class="i"><use href="#bars"/></svg></span><div><b>Indicadores</b><span>os sinais de que o encontro está dando certo.</span></div></div>
     <div class="node" data-step="2" data-a="right" style="--d:0.6s;left:1320px;top:762px;--fd:-3s"><span class="ic"><svg class="i"><use href="#bolt"/></svg></span><div><b>Tecnologia</b><span>e-mail, formulário, WhatsApp: os meios do encontro.</span></div></div>
-    <div class="eco-chain" data-step="3"><span><svg class="i"><use href="#doc"/></svg>Informação completa</span><i>›</i><span><svg class="i"><use href="#search"/></svg>Conhecemos melhor</span><i>›</i><span><svg class="i"><use href="#group"/></svg>Nos relacionamos melhor</span><i>›</i><span class="win"><svg class="i"><use href="#bars"/></svg>Mais resultados</span></div>
     <div class="notes">
       <p>"No CRM, tudo gira em torno do relacionamento. E cada parte tem o seu papel na história da Carla."</p>
       <p class="cue">Clique: os três elementos da esquerda. Clique: os três da direita.</p>
       <p>"As pessoas são o Roberto e todos os perfis com quem nos relacionamos. Os dados são o que sabemos sobre ele: cargo, empresa, interesses. As campanhas são os convites da Carla, cada um uma chance de encontro. A governança são as regras do aplicativo, os combinados que mantêm tudo confiável. Os indicadores mostram se o encontro está dando certo. E a tecnologia (e-mail, formulário, WhatsApp) são os meios para o encontro acontecer."</p>
-      <p class="cue">Clique 3: a escada, embaixo.</p>
-      <p>"E é por isso que cada informação registrada importa: quando temos informação completa, conhecemos melhor o público, nos relacionamos melhor e geramos mais resultados. Cada dado sobre o Roberto é um passo que aproxima a Carla dele. E quem são os Robertos da nossa base?"</p>
+      <p>"Essas são as partes. Mas como elas viram resultado?"</p>
+    </div>
+  </section>
+
+  <!-- 6B UM NOVO OLHAR -->
+  <section class="slide bg-sky s-manif" data-stage="1" data-hud="light" data-act="Um novo olhar">
+    <div class="top stack">
+      <div class="kicker">Um novo jeito de olhar para o CRM</div>
+      <h1>Cada informação registrada fortalece a nossa estratégia de relacionamento.</h1>
+    </div>
+    <div class="stairs">
+      <div class="stair" data-step="1"><span class="si"><svg class="i"><use href="#doc"/></svg></span><b>Registramos cada informação</b><p>cargo, empresa e interesses do Roberto</p></div>
+      <div class="stair" data-step="2"><span class="si"><svg class="i"><use href="#search"/></svg></span><b>Conhecemos quem é quem</b><p>o que ele faz e o que ele procura</p></div>
+      <div class="stair" data-step="3"><span class="si"><svg class="i"><use href="#chat"/></svg></span><b>Falamos a coisa certa</b><p>o convite certo chega à pessoa certa</p></div>
+      <div class="stair" data-step="4"><span class="si"><svg class="i"><use href="#bars"/></svg></span><b>Geramos mais resultados</b><p>inscrição, presença e uma relação que continua</p></div>
+    </div>
+    <div class="mf-hop" id="mfhop"><svg class="i"><use href="#thumb"/></svg></div>
+    <div class="notes">
+      <p>"Por isso, queremos propor um novo jeito de olhar para o CRM: cada informação registrada fortalece a nossa estratégia de relacionamento."</p>
+      <p class="cue">Um clique por degrau: o degrau cresce e o like sobe até ele.</p>
+      <p>"Tudo começa quando registramos cada informação: o cargo, a empresa, os interesses do Roberto."</p>
+      <p>"Com isso, conhecemos quem é quem: o que ele faz e o que ele procura."</p>
+      <p>"Aí falamos a coisa certa: o convite do evento de inovação chega à pessoa certa, na hora certa."</p>
+      <p>"E geramos mais resultados: inscrição, presença e uma relação que continua depois do evento."</p>
+      <p class="cue">Avance: o último degrau leva direto aos números.</p>
+      <p>"E quem são os Robertos da nossa base?"</p>
     </div>
   </section>
 
@@ -2196,7 +2223,7 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 
     <div class="gn-src">*Dados de 2024. Campanhas de janeiro a outubro de 2026.</div>
     <div class="notes">
-      <p>"Lembram do Roberto? Na nossa base, há muitos Robertos. Olhem com quem a gente se relaciona."</p>
+      <p>"Na nossa base, há muitos Robertos. Olhem com quem a gente se relaciona."</p>
       <p class="cue">Clique 1: as campanhas com as 1.000 maiores empresas contribuintes.</p>
       <p>"Com as 1.000 maiores empresas contribuintes, de janeiro a outubro de 2026, foram 110 campanhas, 695 empresas impactadas e 32.910 contatos mobilizados, a partir de uma base de 4.873 contatos."</p>
       <p class="cue">Clique 2: os percentuais.</p>
@@ -2407,7 +2434,7 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
     <div class="tip" data-step="4"><svg class="i"><use href="#bulb"/></svg><span><b>Dica do cupido:</b> soube que um contato mudou de cargo, empresa ou telefone? Atualize o CRM.</span></div>
     <div class="notes">
       <p class="cue">Marcador no alto: etapa 3, primeira conversa. E ela não saiu como a Carla esperava.</p>
-      <p>"A Carla enviou o convite… e o e-mail voltou. Lembram do Roberto? Ele mudou de empresa em 2023, virou diretor e trocou de telefone. No nosso cadastro, ele continuava igual a 2019. Perfil desatualizado não dá match."</p>
+      <p>"A Carla enviou o convite… e o e-mail voltou. Lembram do Roberto? Ele mudou de empresa em 2023, virou diretor e trocou de telefone. No nosso cadastro, ele continuava igual a 2019. Perfil desatualizado não dá match. Lembram da escada? Sem o primeiro degrau, a informação completa, não tem como subir."</p>
       <p class="cue">Clique: o perfil do Roberto se atualiza com calma, campo a campo.</p>
       <p>"É por isso que temos a telequalificação: ela confirma, atualiza e completa as informações dos nossos contatos."</p>
       <p>"Neste ano, com base no levantamento dos públicos estratégicos do CRM, a meta era qualificar entre 17 e 20 mil contatos. O projeto está em andamento, com aproximadamente 20 mil contatos qualificados até hoje."</p>
@@ -2917,7 +2944,7 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
   idb().then(db=>{const rq=db.transaction('v').objectStore('v').get('case');rq.onsuccess=()=>{if(rq.result)loadVid(rq.result,false);};}).catch(()=>{});
 
   // slide 5: coração que pula de degrau em degrau
-  const mfH=document.getElementById('mfhop'),MFX=[321,747,1173,1599],MFH=[252,348,444,540];
+  const mfH=document.getElementById('mfhop'),MFX=[321,747,1173,1599],MFH=[300,380,460,540];
   const mfPos=k=>({x:MFX[k-1]-36,y:1080-80-MFH[k-1]-40});
   function manifRender(s,dir,entering){
     const k=Math.min(s,4);
