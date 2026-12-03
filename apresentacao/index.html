@@ -2163,6 +2163,17 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 .s-lead .ld-src{position:absolute;left:120px;right:120px;bottom:56px;font:600 19px/1.3 var(--body);color:#5f7299}
 .s-lead .ld-s{height:470px}
 
+
+/* botão de tela cheia */
+#fsbtn{position:fixed;right:18px;bottom:18px;z-index:58;display:flex;align-items:center;gap:10px;padding:11px 18px 11px 14px;border:0;border-radius:999px;background:rgba(6,20,58,.82);color:#fff;font:700 15px/1 var(--body);letter-spacing:.02em;cursor:pointer;box-shadow:0 10px 26px -10px rgba(0,0,0,.6),inset 0 0 0 1.5px rgba(143,220,255,.35);backdrop-filter:blur(6px);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .35s,transform .35s,background .2s}
+#fsbtn[hidden]{display:none}
+body.ui-on #fsbtn{opacity:1;transform:none;pointer-events:auto}
+#fsbtn:hover{background:var(--brand)}
+#fsbtn:focus-visible{outline:3px solid #8fdcff;outline-offset:3px}
+#fsbtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#fsbtn .co,body.is-fs #fsbtn .ex{display:none}
+body.is-fs #fsbtn .co{display:block}
+body.autoplay #fsbtn{display:none}
 </style>
 </head>
 <body>
@@ -3188,8 +3199,9 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 </div>
 
 <div id="notes"><h5 id="nh">Roteiro do narrador</h5><div id="nb"></div></div>
-<div id="help"><div><b>Atalhos</b>→ · espaço · Page Down: avançar<br>← · Page Up: voltar<br>F: tela cheia<br>N: mostrar ou esconder o roteiro do narrador<br>A: modo automático (para gravar em vídeo)<br>T: abre o telão do ranking numa nova aba<br>C: abre a área do administrador numa nova aba<br>Home / End: início / fim<br>Clique na metade esquerda: voltar</div></div>
+<div id="help"><div><b>Atalhos</b>→ · espaço · Page Down: avançar<br>← · Page Up: voltar<br>F: tela cheia<br>N: mostrar ou esconder o roteiro do narrador<br>A: modo automático (para gravar em vídeo)<br>Botão no canto inferior direito: tela cheia<br>T: abre o telão do ranking numa nova aba<br>C: abre a área do administrador numa nova aba<br>Home / End: início / fim<br>Clique na metade esquerda: voltar</div></div>
 <div id="auto">AUTO</div>
+<button id="fsbtn" type="button" aria-label="Entrar em tela cheia"><svg class="ex" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><svg class="co" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg><span>Tela cheia</span></button>
 
 <script>
 (function(){
@@ -3645,13 +3657,30 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
     else{document.body.classList.add('autoplay');playT=setInterval(()=>{if(cur===total-1&&step===slides[cur]._max){toggleAuto();return;}next();},4500);}
   }
 
+  /* tela cheia: botão no canto inferior direito, que aparece quando o mouse se mexe e some sozinho */
+  const fsBtn=document.getElementById('fsbtn'), fsLbl=fsBtn.querySelector('span'), de=document.documentElement;
+  const fsEl=()=>document.fullscreenElement||document.webkitFullscreenElement;
+  function toggleFS(){try{
+    if(fsEl()){(document.exitFullscreen||document.webkitExitFullscreen).call(document);}
+    else{const r=(de.requestFullscreen||de.webkitRequestFullscreen).call(de);if(r&&r.catch)r.catch(()=>{});}
+  }catch(err){}}
+  if(!(de.requestFullscreen||de.webkitRequestFullscreen))fsBtn.hidden=true;
+  function fsSync(){const on=!!fsEl();document.body.classList.toggle('is-fs',on);fsLbl.textContent=on?'Sair da tela cheia':'Tela cheia';fsBtn.setAttribute('aria-label',on?'Sair da tela cheia':'Entrar em tela cheia');}
+  document.addEventListener('fullscreenchange',fsSync);document.addEventListener('webkitfullscreenchange',fsSync);
+  let uiT=null;
+  function showUI(){document.body.classList.add('ui-on');clearTimeout(uiT);uiT=setTimeout(()=>{if(!fsBtn.matches(':hover'))document.body.classList.remove('ui-on');},2600);}
+  addEventListener('mousemove',showUI);addEventListener('touchstart',showUI,{passive:true});
+  fsBtn.addEventListener('click',e=>{e.stopPropagation();fsBtn.blur();toggleFS();});
+  fsBtn.addEventListener('mouseleave',showUI);
+  showUI();
+
   addEventListener('keydown',e=>{
     const k=e.key;
     if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(k)){e.preventDefault();next();}
     else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(k)){e.preventDefault();prev();}
     else if(k==='Home')goto(0);
     else if(k==='End'){cur=total-1;step=slides[cur]._max;render(0);}
-    else if(k==='f'||k==='F'){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{});}catch(err){}}
+    else if(k==='f'||k==='F')toggleFS();
     else if(k==='n'||k==='N')document.body.classList.toggle('show-notes');
     else if(k==='a'||k==='A')toggleAuto();
     else if(k==='t'||k==='T')window.open('https://nicollymcosta26-cyber.github.io/match-perfeito-crm/?tela=ranking','telao');
