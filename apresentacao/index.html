@@ -2924,7 +2924,7 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
     <div class="hk-rain" id="vidrain"></div>
     <div class="pad" style="inset:140px 120px auto"><div class="stack" style="gap:14px"><div class="kicker">Case de sucesso</div><h2 style="font-size:64px">Na prática, é assim que o match acontece.</h2></div></div>
     <div class="vframe" id="vframe" data-in="pop" data-in-d=".3">
-      <video id="casevid" playsinline preload="metadata"></video>
+      <video id="casevid" playsinline preload="auto" poster="case-capa.jpg"></video>
       <label class="vdrop" id="vdrop" for="vfile">
         <span class="vplay"><svg class="i"><use href="#play"/></svg></span>
         <b>Espaço para o vídeo do case</b>
@@ -2935,9 +2935,9 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <span class="vbadge"><svg class="i"><use href="#play"/></svg>Case real</span>
     </div>
     <div class="notes">
-      <p class="cue">Antes de apresentar: clique no quadro (ou arraste o arquivo) para carregar o vídeo do case. Ele fica guardado neste navegador, neste computador. Se abrir em outro computador, carregue de novo.</p>
+      <p class="cue">O vídeo do case (Carla Gadelha, da Diretoria de Desenvolvimento Industrial, 2min20) já vem junto da apresentação e carrega pelo link: confira a internet e o som antes de começar. Se a internet falhar, use "Trocar vídeo" e escolha o arquivo no computador.</p>
       <p class="cue">Durante a apresentação: o primeiro clique do passador dá play; o clique seguinte avança. Para pausar, clique no próprio vídeo.</p>
-      <p>"A Carla e o Roberto são personagens, mas essa história acontece de verdade todos os dias. Nada melhor do que ver tudo isso na prática. Vamos assistir a um case real."</p>
+      <p>"A Carla e o Roberto são personagens, mas essa história acontece de verdade todos os dias. Nada melhor do que ver tudo isso na prática. Vamos assistir ao case da Carla Gadelha, da Diretoria de Desenvolvimento Industrial."</p>
     </div>
   </section>
 
@@ -3638,7 +3638,10 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
   document.getElementById('vswap').addEventListener('click',e=>{e.stopPropagation();vfile.click();});
   vid.addEventListener('play',()=>vframe.classList.add('playing'));
   vid.addEventListener('pause',()=>vframe.classList.remove('playing'));
-  idb().then(db=>{const rq=db.transaction('v').objectStore('v').get('case');rq.onsuccess=()=>{if(rq.result)loadVid(rq.result,false);};}).catch(()=>{});
+  // o vídeo do case vem junto da apresentação (case.mp4); se não carregar, usa o que estiver guardado neste navegador
+  vid.addEventListener('loadedmetadata',()=>{vid.controls=true;vframe.classList.add('has');},{once:true});
+  vid.addEventListener('error',()=>{if(vid._url)return;idb().then(db=>{const rq=db.transaction('v').objectStore('v').get('case');rq.onsuccess=()=>{if(rq.result)loadVid(rq.result,false);};}).catch(()=>{});},{once:true});
+  vid.src='case.mp4';
 
   // slide 5: coração que pula de degrau em degrau
   const mfH=document.getElementById('mfhop'),MFX=[321,747,1173,1599],MFH=[300,380,460,540];
