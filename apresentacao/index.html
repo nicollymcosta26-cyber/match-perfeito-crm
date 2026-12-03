@@ -2212,6 +2212,22 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
 .s-sac .sc-reg svg{width:22px;height:22px;fill:currentColor}
 .s-sac .sc-end{position:absolute;left:120px;bottom:64px;padding:16px 28px;border-radius:999px;background:var(--navy);color:#fff;font:600 28px/1 var(--body)}
 .s-sac .sc-end b{color:#8fdcff;font-weight:800}
+
+/* SAC no computador */
+.s-sac .sc-left{width:880px}
+.s-sac .sc-lead{max-width:860px}
+.s-sac .sc-pc{position:absolute;left:1060px;right:110px;top:170px;display:flex;flex-direction:column;align-items:center}
+.s-sac .sc-mon{width:100%;padding:16px;border-radius:26px;background:#0b1f52;box-shadow:0 40px 80px -36px rgba(8,30,90,.75)}
+.s-sac .sc-win{height:520px;border-radius:12px;overflow:hidden;background:linear-gradient(180deg,#f3f8ff,#e3effc);display:flex;flex-direction:column}
+.s-sac .sc-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#dfe9f6}
+.s-sac .sc-bar i{width:12px;height:12px;border-radius:50%;background:#b8c7dd}
+.s-sac .sc-bar span{margin-left:10px;font:700 15px/1 var(--body);color:#5f7299}
+.s-sac .sc-top{display:flex;align-items:center;gap:14px;padding:16px 22px;border-radius:0;background:var(--brand);color:#fff}
+.s-sac .sc-top em{margin-left:auto;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.18);font:700 15px/1 var(--body);font-style:normal}
+.s-sac .sc-chat{padding:22px 26px;gap:16px}
+.s-sac .sc-m p{max-width:440px;font-size:21px}
+.s-sac .sc-neck{width:110px;height:70px;background:linear-gradient(180deg,#0b1f52,#162f6e)}
+.s-sac .sc-foot{width:300px;height:18px;border-radius:12px 12px 6px 6px;background:#0b1f52;box-shadow:0 20px 30px -16px rgba(8,30,90,.6)}
 </style>
 </head>
 <body>
@@ -3054,13 +3070,19 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
         <div class="sc-st" data-step="3"><span class="sc-n">3</span><div><b>Tudo vira histórico</b><small>O atendimento fica registrado no CRM e ajuda a conhecer melhor cada pessoa.</small></div></div>
       </div>
     </div>
-    <div class="sc-phone" aria-hidden="true">
-      <div class="sc-top"><span class="sc-ic"><svg class="i"><use href="#phone"/></svg></span><div><b>SAC</b><small>Serviço de Atendimento ao Cidadão</small></div></div>
-      <div class="sc-chat">
-        <div class="sc-m in" data-step="1" data-a="pop"><span class="sc-av" data-avatar="roberto"></span><p>Oi! Participei do evento de inovação. Onde encontro os materiais apresentados?</p></div>
-        <div class="sc-m out" data-step="2" data-a="pop"><p>Oi, Roberto! Aqui é o SAC. Acabamos de enviar o link para o seu e-mail.</p></div>
-        <div class="sc-reg" data-step="3" data-a="pop"><svg class="i"><use href="#check"/></svg>Atendimento registrado no CRM</div>
+    <div class="sc-pc" aria-hidden="true">
+      <div class="sc-mon">
+        <div class="sc-win">
+          <div class="sc-bar"><i></i><i></i><i></i><span>CRM · Atendimento ao Cidadão</span></div>
+          <div class="sc-top"><span class="sc-ic"><svg class="i"><use href="#phone"/></svg></span><div><b>SAC</b><small>Serviço de Atendimento ao Cidadão</small></div><em>Roberto · Indústria Beta</em></div>
+          <div class="sc-chat">
+            <div class="sc-m in" data-step="1" data-a="pop"><span class="sc-av" data-avatar="roberto"></span><p>Oi! Participei do evento de inovação. Onde encontro os materiais apresentados?</p></div>
+            <div class="sc-m out" data-step="2" data-a="pop"><p>Oi, Roberto! Aqui é o SAC. Acabamos de enviar o link para o seu e-mail.</p></div>
+            <div class="sc-reg" data-step="3" data-a="pop"><svg class="i"><use href="#check"/></svg>Atendimento registrado no CRM</div>
+          </div>
+        </div>
       </div>
+      <div class="sc-neck"></div><div class="sc-foot"></div>
     </div>
     <div class="sc-end" data-step="4"><b>Relacionamento sério</b> é via de mão dupla.</div>
     <div class="notes">
