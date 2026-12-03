@@ -14,15 +14,15 @@ Não apague o `index.html`: sem ele, o GitHub Pages não tem página para abrir.
 
 | Situação | Pontos |
 |---|---|
-| Acerto nos filtros (3) | +100 cada |
-| Acerto nos perfis (8) | +100 cada |
-| Acerto no chat com a Helena (6) | +200 cada |
+| Acerto nos filtros (2) | +100 cada |
+| Acerto nos perfis (6) | +100 cada |
+| Acerto no chat com a Helena (5) | +200 cada |
 | Super like na Helena (só existe 1 super like por partida) | +200 de bônus |
 | Like em contato desatualizado, duplicado ou descadastrado | −50 |
 | Deixar a Helena passar | Game Over (vai para o fim da lista e não entra no pódio) |
 
-Máximo: 2.500 pontos. Ganham as 3 maiores pontuações. Empate: vence quem decidiu mais rápido. O relógio só corre enquanto a pessoa decide e para durante as explicações e as falas da Helena.
-"Mais rápidos" mostra quem terminou com pelo menos 12 acertos, pelo menor tempo de decisão. Só a primeira partida de cada celular conta; as outras são treino.
+Máximo: 2.000 pontos. Ganham as 3 maiores pontuações. Empate: vence quem decidiu mais rápido. O relógio só corre enquanto a pessoa decide e para durante as explicações e as falas da Helena.
+"Mais rápidos" mostra quem terminou com pelo menos 9 acertos (de 13), pelo menor tempo de decisão. Só a primeira partida de cada celular conta; as outras são treino.
 
 ## Encerrar a rodada
 

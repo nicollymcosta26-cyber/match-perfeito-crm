@@ -729,24 +729,17 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 /* ---------------- Conteúdo aprovado no documento ---------------- */
 const FILTERS = [
   {q:'Quem tem tudo a ver com esse encontro? Comece pelo tipo de empresa.',
-   o:['Empresas de todos os portes e setores: quanto mais gente, mais inscrições','Empresas industriais de base tecnológica','Lojas de varejo que vendem robô aspirador (é tecnologia, né?)','A lista de convidados do ano passado, que deu supercerto'],
-   c:1, ok:'Filtro certeiro! 🎯 O papo é inovação na indústria, então o par ideal é a indústria de base tecnológica.',
-   err:['Volume não é match 😅 Uma mensagem incrível só funciona quando chega às pessoas certas. O par ideal é a empresa industrial de base tecnológica.',
+   o:['Empresas de todos os portes e setores: quanto mais gente, mais inscrições','Empresas industriais, de preferência de base tecnológica','Lojas de varejo que vendem robô aspirador (é tecnologia, né?)','A lista de convidados do ano passado, com contatos diversos, que deu supercerto'],
+   c:1, ok:'Filtro certeiro! 🎯 O papo é inovação na indústria, então o par ideal é a empresa industrial, de preferência de base tecnológica.',
+   err:['Volume não é match 😅 Uma mensagem incrível só funciona quando chega às pessoas certas. O par ideal é a empresa industrial, de preferência de base tecnológica.',
         null,
-        'Robô aspirador é tecnologia, mas varejo não é indústria 😂 O par ideal é a empresa industrial de base tecnológica.',
-        'Lista velha, perfis velhos: muita gente mudou de cargo e de empresa desde então. O par ideal é a indústria de base tecnológica, com a base atualizada.']},
-  {q:'E o que essa empresa precisa fazer para dar match?',
-   o:['Comercializar produtos de tecnologia','Precisar aumentar a produtividade, como toda empresa do planeta','Desenvolver soluções de IA, automação ou tecnologia aplicáveis à indústria','Ter aberto vários e-mails nossos este ano, sobre qualquer assunto'],
-   c:2, ok:'Isso! 💡 Quem desenvolve IA, automação e tecnologia aplicável tem assunto de sobra com o Congresso.',
-   err:['Pegadinha! Vender tecnologia não é o mesmo que desenvolver. O match é com quem desenvolve IA, automação ou tecnologia aplicável à indústria.',
-        'Toda empresa quer produtividade, então esse filtro não separa ninguém 😅 O match é com quem desenvolve IA, automação ou tecnologia aplicável à indústria.',
-        null,
-        'Engajamento não é afinidade: tem gente que abre tudo e não liga para IA. O match é com quem desenvolve IA, automação ou tecnologia aplicável à indústria.']},
+        'Robô aspirador é tecnologia, mas varejo não é indústria 😂 O par ideal é a empresa industrial, de preferência de base tecnológica.',
+        'Lista velha e misturada: tem contato de todo tipo, e muita gente mudou de cargo e de empresa desde então. O par ideal é a empresa industrial, de preferência de base tecnológica, com a base atualizada.']},
   {q:'E quem, dentro da empresa, deve receber o convite?',
-   o:['Contato em cargo estratégico de IA, inovação ou tecnologia, com cadastro atualizado','Quem cuida de manutenção, qualidade e processos produtivos na fábrica','O diretor certo, mesmo com e-mail devolvido na última campanha','Quem aparece duas vezes no CRM: assim a chance de resposta dobra 😎'],
+   o:['Contato em cargo estratégico de IA, inovação ou tecnologia, com cadastro atualizado','Qualquer pessoa da empresa: estagiário, assistente administrativo, quem atender primeiro','O diretor certo, mesmo com e-mail devolvido na última campanha','Quem aparece duas vezes no CRM: assim a chance de resposta dobra 😎'],
    c:0, ok:'Combinação perfeita: empresa certa, pessoa certa e dado certo. 💙 Agora vamos conhecer os perfis.',
    err:[null,
-        'Pegadinha! A empresa é a certa, mas o tema do Congresso é inovação. O convite é para quem ocupa cargo estratégico de IA, inovação ou tecnologia.',
+        'Pegadinha! A empresa é a certa, mas o convite não é para qualquer pessoa. O tema do Congresso é inovação: o convite é para quem ocupa cargo estratégico de IA, inovação ou tecnologia.',
         'Cargo certo, dado errado: e-mail devolvido é sinal de perfil desatualizado. Antes de convidar, telequalifique.',
         'Duplicidade não dobra a chance, dobra o convite 😬 Base sem duplicidade e convite para o cargo estratégico com cadastro atualizado.']}
 ];
@@ -857,8 +850,8 @@ const ALL_PROFILES = [
    warn:'📬 Abre 100% dos e-mails', wk:'ok',
    why:'Engajamento alto não é afinidade com o tema: ele abre tudo, mas o assunto dele é gestão de pessoas, não IA na indústria.',
    av:{skin:'#E8B894',hair:'curly',hc:'#3A2618',glasses:'#1B2540',cloth:'cardigan',cc:'#6F81A0',cc2:'#FFFFFF',bg:['#FFE3B0','#D98A3A'],icon:'mail',scene:'office'}},
-  {n:'Paulo Teixeira',a:54,r:'Diretor Industrial',org:'Indústria de embalagens',d:'a 1 ligação de distância',
-   bio:'Era gerente, virei diretor e troquei de telefone. A qualificação de contatos me achou e atualizou tudo. Agora quero IA na linha de produção.',tags:['IA na produção','Competitividade','Automação'],m:true,
+  {n:'Paulo Teixeira',a:54,r:'Gerente Industrial',org:'Indústria de embalagens',d:'a 1 ligação de distância',
+   bio:'Era coordenador, virei gerente e troquei de telefone. A qualificação de contatos me achou e atualizou tudo. Agora quero IA na linha de produção.',tags:['IA na produção','Competitividade','Automação'],m:true,
    warn:'✅ Perfil verificado pela Qualificação de Contatos em 2026', wk:'ok',
    why:'Cargo estratégico, interesse em IA e cadastro confirmado: o perfil que todo convite quer encontrar.',
    av:{skin:'#8D5A3B',hair:'short',hc:'#BFC3C9',beard:'stubble',cloth:'suit',cc:'#1B2540',cc2:'#FFFFFF',tie:'#00C2D7',bg:['#7FE0EE','#163E98'],icon:'gear',scene:'blueprint'}},
@@ -870,44 +863,34 @@ const ALL_PROFILES = [
 ];
 ['blueprint','postits','newsroom','mystery','workspace','office','gov','nature','startup','social','lab','campus','comms','publicSector','law','dataroom','spreadsheet','ai','robotics'].forEach((sc, i) => { ALL_PROFILES[i].av.scene = sc; });
 Object.entries({1:'#3E6A8A', 7:'#3E7B5A', 14:'#4F6E8C', 15:'#2B2B2B'}).forEach(([k, c]) => { ALL_PROFILES[k].av.iris = c; });
-/* Baralho do workshop: 8 perfis (4 match, 4 não match: alcance sem afinidade, cadastro desatualizado, descadastro e duplicidade). Os demais ficam de reserva em ALL_PROFILES. */
-const PROFILES = ['Juliana Prado','Lipe Trends','Helena Costa','Marlene Siqueira','Paulo Teixeira','Luciana Prates','João da Silva (cópia 3)','Fernanda Lima'].map(n => ALL_PROFILES.find(p => p.n === n));
+/* Baralho do workshop: 6 perfis (3 match, 3 não match: alcance sem afinidade, descadastro e duplicidade). Os demais ficam de reserva em ALL_PROFILES. */
+const PROFILES = ['Juliana Prado','Lipe Trends','Helena Costa','Paulo Teixeira','Luciana Prates','João da Silva (cópia 3)'].map(n => ALL_PROFILES.find(p => p.n === n));
 const HELENA = PROFILES.findIndex(p => p.n === 'Helena Costa');
 
-/* Chat com a contato (Helena). Segue o fio do roteiro (Análise → Planejamento → roteiro do encontro → base atualizada → Execução → ordem do date)
-   e, em cada passo, revisa um conceito da apresentação (relevância, planejamento com antecedência, público e régua, qualificação de contatos, canais e formulário, mensuração).
+/* Chat com a contato (Helena). Segue o fio do roteiro (Análise → Planejamento → base atualizada → Execução → ordem do date)
+   e, em cada passo, revisa um conceito da apresentação (relevância, planejamento com antecedência, qualificação de contatos, canais e formulário, mensuração).
    o: [mensagem da área, [respostas da Helena]]; c: certa; ord: ordem na tela; bridge: como ela retoma o rumo quando a resposta erra */
 const CHAT = [
   {t:'Análise',
    msg:['Oi! 👋', 'Confesso: recebo uns 30 convites por semana… o que você tem pra mim? 🤨'],
-   o:[['Antes de te convidar: me conta mais sobre você e o que você busca.', ['Gostei! Quase ninguém pergunta antes 😍', 'Cuido da estratégia de tecnologia aqui da empresa e ando de olho em IA aplicada à produção.']],
-      ['Já vou te mandar o convite!', ['Convite? Você nem sabe do que eu gosto 😅']],
-      ['Prezado(a) cliente, temos o prazer de convidá-lo(a) para o nosso evento!', ['Prezado(a)? 😅 Parece convite para 48 mil pessoas ao mesmo tempo.']],
+   o:[['Vi que você define a estratégia de tecnologia da sua empresa. O Congresso vai debater IA aplicada à indústria: tem tudo a ver com você.', ['Opa, fez a lição de casa! 😍', 'É exatamente o que está no meu radar.']],
+      ['Olá! O Congresso de Inovação da Indústria está com inscrições abertas. Garanta já a sua vaga!', ['Bonito… mas igual aos outros 29 da semana 😴 O que isso tem a ver comigo?']],
+      ['Temos de tudo! Congresso, cursos, consultoria, editais, revista… é só escolher!', ['Tudo pra todo mundo? Assim não sei nem por onde começar 😵']],
       ['Vi suas fotos de Gramado no Instagram e já separei sua cadeira na primeira fila!', ['Hmm… isso foi meio invasivo 😳 Fala do meu trabalho, vai.']]],
    c:0, ord:[2,0,3,1],
-   bridge:['Deixa eu me apresentar, então: cuido da estratégia de tecnologia e ando de olho em IA aplicada à produção.'],
-   ok:'Análise da demanda', bad:'Pulou a análise',
-   seal:'Todo bom match começa pela análise: entender a demanda e o perfil antes de convidar. Relevância vem dos interesses registrados no CRM, não de texto genérico nem de bisbilhotar a vida do contato.'},
+   bridge:['Dá uma olhada no meu perfil: eu cuido da estratégia de tecnologia da empresa.'],
+   ok:'Análise do perfil', bad:'Ignorou o perfil',
+   seal:'Todo bom match começa pela análise: antes de convidar, olhe o perfil. Cargo e interesses registrados no CRM mostram o que é relevante para cada contato, sem texto genérico, sem excesso de informação e sem bisbilhotar a vida de ninguém.'},
   {t:'Planejamento',
-   msg:['IA na produção é comigo mesma 🤖', 'Um evento com credenciamento e crachá me interessa. Qual é a ideia? 👀'],
+   msg:['IA na produção é comigo mesma 🤖', 'Se vocês têm serviços de inovação para a minha indústria, quero saber. Qual é a ideia? 👀'],
    o:[['Vamos planejar o nosso primeiro encontro com antecedência.', ['Gente que planeja com antecedência? Já gostei 📅', 'Ninguém marca casamento para a semana que vem, né?']],
       ['Deixa eu pesquisar mais sobre você antes. Só mais umas três semanas…', ['Mais pesquisa? Já te contei o essencial 🙈']],
-      ['Bora marcar para a semana que vem? Com conteúdo pronto, 3 dias úteis resolvem!', ['3 dias é para um comunicado pontual. Com crachá e credenciamento? Corajoso 😬']],
+      ['Bora marcar para a semana que vem? Com conteúdo pronto, 3 dias úteis resolvem!', ['3 dias é para um comunicado pontual. Evento com inscrição e credenciamento? Corajoso 😬']],
       ['Bora já para o relacionamento sério? Já reservei o salão 💍', ['Calma! A gente acabou de se conhecer 😂']]],
    c:0, ord:[1,3,0,2],
    bridge:['Que tal a gente planejar esse primeiro encontro com calma e antecedência? 📅'],
    ok:'Planejamento com antecedência', bad:'Era hora de planejar',
    seal:'Com a demanda entendida, é hora de planejar. Quanto maior o compromisso, mais cedo a conversa começa: evento com formulário, aprovação e credenciamento pede planejamento com antecedência. O prazo é só uma referência: algumas demandas saem mais rápido.'},
-  {t:'O roteiro do encontro',
-   msg:['Gosto de quem chega preparado 😏', 'O que vai ter no roteiro do nosso primeiro encontro?'],
-   o:[['Estratégia, público segmentado e régua definidos, plano de ação com KPIs e validação interna.', ['Até KPI? Que charme 📊']],
-      ['Save the date, convite oficial, lembrete, confirmação e pós-evento.', ['Hmm, isso é só a sequência de mensagens…', 'Cadê a estratégia? E os KPIs? 🤔']],
-      ['Estratégia, configuração do segmento, execução do disparo e registro de aprendizados.', ['Disparo no meio do plano? Calma, isso já é execução 😬']],
-      ['Um disparo para a base inteira, com o assunto "URGENTE!!!" e muita fé 🙏', ['Três exclamações? Isso cai no spam antes de cair no coração 😂']]],
-   c:0, ord:[3,1,2,0],
-   bridge:['Pra mim, roteiro bom tem estratégia, público e régua definidos, KPIs e validação interna.'],
-   ok:'Plano de ação completo', bad:'Faltou estratégia, KPIs ou validação',
-   seal:'Plano de ação: estratégia, público qualificado e régua definidos, KPIs e validação interna. Campanha eficiente começa antes do primeiro disparo.'},
   {t:'Base atualizada', sys:'⏳ Dois dias depois',
    msg:['Ah, antes de o convite sair: a empresa mudou o domínio, e o meu e-mail mudou 😅', 'O antigo para de funcionar na sexta.'],
    o:[['Obrigado por avisar! Já atualizo o seu e-mail no CRM para o convite chegar certinho.', ['Que eficiência! 🥹 Assim dá gosto.']],
@@ -943,35 +926,27 @@ const CHAT = [
 const ENDINGS = {
   match:{say:['Aceito o convite! Inscrição confirmada, nos vemos no Congresso 💙'], rsvp:'✅ Helena confirmou presença', sys:'📅 O Congresso aconteceu · credenciamento feito · pesquisa de satisfação enviada',
          /* conversa depois do evento: cada item é uma troca (Helena fala, a área responde tocando no botão) */
-         /* um passo por mensagem: avaliação do evento → relatório → pedido de conteúdo → cadastro */
+         /* avaliação do evento → relatório → despedida */
          talk:[{after:['Que evento! 😍 Já respondi a pesquisa de satisfação e dei nota máxima 📝'],
-                reply:'Que bom! Suas respostas vão para o relatório do evento, e é com ele que a gente planeja o próximo encontro 😉'},
-               {after:['Saí de lá com vontade de me aprofundar em inovação.', 'Vocês têm material para eu continuar estudando?'],
-                /* 4 alternativas (não valem ponto: a Helena já decidiu ir). Errou? Ela reage e as opções restantes voltam. */
-                opts:[['Temos, sim! São publicações e estudos sobre inovação. Você pode se cadastrar para recebê-los por e-mail ou acessar a página de publicações do Portal da Indústria 📚', []],
-                      ['Te mando agora todos os nossos PDFs, de todos os temas. Uns 300, mais ou menos!', ['300 PDFs?! Eu só pedi inovação 😅 Tem algo mais certeiro?']],
-                      ['Dá uma procurada no Google, deve ter alguma coisa por aí.', ['Ué, achei que vocês fossem a minha fonte 🙃 Não têm nada próprio?']],
-                      ['Te coloco em todas as nossas listas de e-mail, inclusive a de receitas!', ['Receitas?! 😂 Quero só conteúdo de inovação, por favor.']]],
-                c:0, ord:[2,0,3,1],
-                sys:'📚 Links enviados: cadastro para receber por e-mail e página de publicações do Portal da Indústria',
-                last:['Perfeito, já vou me cadastrar 🤓', 'Isso, sim, é relacionamento sério. Até o próximo match 💙']}]},
+                reply:'Que bom! Suas respostas vão para o relatório do evento, e é com ele que a gente planeja o próximo encontro 😉',
+                last:['Isso, sim, é relacionamento sério. Até o próximo match 💙']}]},
   quase:{say:['Recebi seu convite com carinho… mas acho melhor a gente não sair agora.', 'Quem sabe em outra oportunidade? 🙂'], rsvp:'✉️ Convite recusado · fica para uma próxima'},
   ghost:{rsvp:'👻 Helena visualizou e não respondeu', sys:'❌ Sem confirmação de presença: ela não vai ao evento', status:'visto por último agora'}
 };
 /* Helena vai ficando com o pé atrás conforme os erros se acumulam */
-const MOOD = {2:'Hmm… tô começando a ficar com o pé atrás 🤨', 4:'Sinceramente? Não tô sentindo firmeza 😕'};
+const MOOD = {2:'Hmm… tô começando a ficar com o pé atrás 🤨', 3:'Sinceramente? Não tô sentindo firmeza 😕'};
 const moodAt = i => {
   if (S.ans.c[i] === CHAT[i].c) return null;
   const wrong = CHAT.slice(0, i + 1).reduce((n, q, j) => n + (S.ans.c[j] !== q.c ? 1 : 0), 0);
   return MOOD[wrong] || null;
 };
-const TOTAL = FILTERS.length + PROFILES.length + CHAT.length; // 17
+const TOTAL = FILTERS.length + PROFILES.length + CHAT.length; // 13 (2 filtros + 6 perfis + 5 decisões no chat)
 
 const RESULTS = {
-  match:{min:Math.ceil(TOTAL * .7), title:'Deu Match! 🔥', sub:'Você e o CRM foram feitos um para o outro.',
+  match:{min:Math.round(TOTAL * .7), title:'Deu Match! 🔥', sub:'Você e o CRM foram feitos um para o outro.',
     text:'Você escolheu o público com critério, respeitou cada etapa e ainda fechou com o balanço. Com você, o CRM vira relacionamento sério: dados atualizados, convites certeiros e nenhum contato no vácuo.',
     a:['Minhas respostas','review'], b:['Jogar de novo','restart']},
-  quase:{min:Math.ceil(TOTAL * .5), title:'Quase lá! 👀', sub:'Tem química, mas ainda falta acertar uns detalhes.',
+  quase:{min:Math.round(TOTAL * .5), title:'Quase lá! 👀', sub:'Tem química, mas ainda falta acertar uns detalhes.',
     text:'Você tem potencial para um match duradouro, mas alguns perfis escaparam ou algum passo saiu da ordem. Revise suas respostas, ajuste os filtros e lembre: no CRM, contato bem cuidado é contato que responde.',
     a:['O que ajustar','review'], b:['Tentar de novo','restart']},
   ghost:{min:0, title:'Levou Ghosting! 👻', sub:'Visualizou, mas não respondeu.',
@@ -1350,7 +1325,7 @@ const PTS = {f: 100, p: 100, c: 200, sup: 200, pen: 50};
 const isPen = p => !!(p.old || p.wk === 'stop');
 const MAX_PTS = FILTERS.length * PTS.f + PROFILES.length * PTS.p + CHAT.length * PTS.c + PTS.sup;
 /* "Mais rápidos": quem terminou, com pelo menos 70% de acertos, no menor tempo de decisão */
-const MIN_FAST = Math.ceil(TOTAL * .7);
+const MIN_FAST = Math.round(TOTAL * .7);
 
 const Board = {
   live: /^https:\/\//.test(LB_URL),
@@ -1535,7 +1510,7 @@ function listUpdater(container, {rowH = 64, skip = 0, max = 50, meId = null, mod
 const loadScript = src => new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
 
 /* ---------------- Estado ---------------- */
-const KEY = 'matchPerfeito.v4';
+const KEY = 'matchPerfeito.v5';
 const fresh = () => ({screen:'splash', f:0, p:0, c:0, ans:{f:[], p:[], c:[]}});
 let S = fresh();
 let saved = null;
@@ -1549,7 +1524,7 @@ function score(){
   const c = CHAT.reduce((n, q, i) => n + (S.ans.c[i] === q.c ? 1 : 0), 0);
   const total = f + p + c, rank = {ghost: 0, quase: 1, match: 2};
   const overall = total >= RESULTS.match.min ? 'match' : total >= RESULTS.quase.min ? 'quase' : 'ghost';
-  /* A Helena só aceita o convite se as respostas dela no chat estiverem certas (5 ou 6 de 6) */
+  /* A Helena só aceita o convite se as respostas dela no chat estiverem certas (4 ou 5 de 5); com 3, recusa; com 2 ou menos, ghosting */
   const chatTier = c >= Math.ceil(CHAT.length * .7) ? 'match' : c >= Math.ceil(CHAT.length * .5) ? 'quase' : 'ghost';
   const tier = S.lost ? 'ghost' : rank[chatTier] < rank[overall] ? chatTier : overall;
   const sup = S.sup === HELENA && S.ans.p[HELENA] === true;
@@ -1600,7 +1575,7 @@ VIEWS.splash = () => {
     <div class="foot">
       ${inProgress ? `<button class="btn light" id="resume">Continuar de onde parei</button><button class="btn outline-w small" id="start">Começar do zero</button>`
                    : `<button class="btn primary" id="start">Começar</button>`}
-      <p class="fine">Leva uns 5 minutos. Sem login, sem cadastro, só critério.</p>
+      <p class="fine">Leva uns 4 minutos. Sem login, sem cadastro, só critério.</p>
     </div></section>`;
   $('#start').onclick = () => { S = fresh(); saved = null; S.draft = {nome: ''}; go('nome'); };
   const r = $('#resume'); if (r) r.onclick = () => { S = saved; saved = null; render(); };
@@ -1616,7 +1591,7 @@ VIEWS.howto = () => {
       <div class="rule"><span class="ic" style="background:#D2EFF5;color:#2148A0">${ico('chat', 30)}</span><p><b>No chat, escolha a melhor resposta.</b> Cada acerto na conversa vale <b>200 pontos</b>.</p></div>
       <div class="rule"><span class="ic" style="background:#FFF4D1;color:#E09A00">${ico('trophy', 30)}</span><p><b>Filtros e perfis valem 100.</b> Like em contato desatualizado, duplicado ou descadastrado custa <b>−50</b>.</p></div>
       <div class="rule"><span class="ic" style="background:#E6ECF7;color:#2148A0">${ico('clock', 28)}</span><p><b>Empate?</b> Vence quem decidiu mais rápido. O relógio só corre enquanto você decide, nunca enquanto lê as explicações. Só a primeira partida conta.</p></div>
-      <div class="stats3"><div><strong>3</strong><span>etapas</span></div><div><strong>${TOTAL}</strong><span>interações</span></div><div><strong>~5</strong><span>minutos</span></div></div>
+      <div class="stats3"><div><strong>3</strong><span>etapas</span></div><div><strong>${TOTAL}</strong><span>interações</span></div><div><strong>~4</strong><span>minutos</span></div></div>
     </div>
     <div class="foot"><button class="btn primary" id="ok">Entendi, bora!</button></div></section>`;
   $('#ok').onclick = () => go('mission');
@@ -1650,7 +1625,7 @@ VIEWS.intro1 = () => {
       <span class="eyebrow">Etapa 1 de 3 · Filtros</span>
       <h2>Antes de sair dando like, ajuste seus filtros</h2>
       <p class="lead">No app de namoro você escolhe distância e idade. No CRM, você escolhe o perfil de quem tem tudo a ver com o evento.</p>
-      <div class="mini"><div>${ico('columns', 22)} Que empresa?</div><div>${ico('gear', 22)} Fazendo o quê?</div><div>${ico('target', 22)} Quem?</div></div>
+      <div class="mini"><div>${ico('columns', 22)} Que empresa?</div><div>${ico('target', 22)} Quem?</div></div>
     </div>
     <div class="foot"><button class="btn primary" id="ok">Ajustar filtros</button></div></section>`;
   $('#ok').onclick = () => { S.f = 0; go('filter'); };
@@ -2673,7 +2648,7 @@ const DEMO = location.hash.replace('#', '');
 if (DEMO === 'demo-perfis'){ S = fresh(); S.ans.f = FILTERS.map(q => q.c); S.screen = 'swipe'; }
 else if (DEMO === 'demo-chat'){ S = fresh(); S.ans.f = FILTERS.map(q => q.c); S.ans.p = PROFILES.map(p => p.m); S.p = PROFILES.length; S.screen = 'chat'; }
 else if (DEMO.startsWith('demo-res')){ S = fresh(); S.ans.f = FILTERS.map(q => q.c); S.ans.p = PROFILES.map(p => p.m); S.ans.c = CHAT.map(q => q.c); S.p = PROFILES.length; S.c = CHAT.length;
-  if (DEMO === 'demo-res-quase'){ S.ans.p = PROFILES.map((p, i) => i < 4 ? !p.m : p.m); S.ans.c = CHAT.map((q, i) => i < 3 ? (q.c + 1) % q.o.length : q.c); }
+  if (DEMO === 'demo-res-quase'){ S.ans.p = PROFILES.map((p, i) => i >= 3 ? !p.m : p.m); S.ans.c = CHAT.map((q, i) => i < 2 ? (q.c + 1) % q.o.length : q.c); }
   if (DEMO === 'demo-res-ghost'){ S.ans.f = FILTERS.map(q => (q.c + 1) % q.o.length); S.ans.p = PROFILES.map(() => true); S.ans.c = CHAT.map(q => (q.c + 1) % q.o.length); }
   S.screen = 'result'; }
 const TELA = (QS.get('tela') || '').toLowerCase() || ({'#ranking': 'ranking', '#admin': 'admin'})[location.hash] || '';
