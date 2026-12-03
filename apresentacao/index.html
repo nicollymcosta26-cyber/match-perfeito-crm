@@ -2399,6 +2399,18 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
 .s-tut .tr2.win .tr2-b{background:var(--ice)}
 .s-n26 .gn-types .gn-ct{flex:none}
 .s-n26 .gn-52 span{flex:1;min-width:0}
+
+/* SAC e Ouvidoria */
+.s-sac .sc-who{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:860px}
+.s-sac .sc-who > div{padding:14px 20px;border-radius:20px;background:var(--ice);border:1.5px solid #cfe6fb}
+.s-sac .sc-who b{display:block;font:800 22px/1 var(--display);color:var(--brand)}
+.s-sac .sc-who span{display:block;margin-top:6px;font:600 19px/1.3 var(--body);color:var(--ink)}
+.s-sac .sc-left{gap:16px}
+.s-sac .sc-lead{font-size:25px;line-height:1.38}
+.s-sac .sc-steps{gap:12px;margin-top:2px}
+.s-sac .sc-st{padding:14px 24px 14px 16px}
+.s-sac .sc-st b{font-size:27px}
+.s-sac .sc-st small{font-size:20px;margin-top:4px}
 </style>
 </head>
 <body>
@@ -2819,14 +2831,14 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <div class="ec-top"><span class="ec-av" data-avatar="carla"></span><div><b>Carla</b><small>eventos e reuniões · 2026</small></div></div>
       <div class="ec-msg ec-me" data-step="3"><p>“Oi! Vem para o nosso evento?”</p><div class="ec-n"><b data-count="114481">114.481</b><span>convites enviados</span></div></div>
       <div class="ec-sys" data-step="4"><svg class="i"><use href="#group"/></svg><span>para <b data-count="27456">27.456</b> Robertos</span></div>
-      <div class="ec-msg ec-you" data-step="5" data-a="pop"><span class="ec-thumb"><svg class="i"><use href="#thumb"/></svg></span><div><p>“Vou!” <em class="ev-tag">Deu match!</em></p><div class="ec-n"><b data-count="27471">27.471</b><span>disseram “vou!”</span></div><small>em <strong>54 eventos</strong>: em média, <strong>509 por evento</strong></small></div></div>
+      <div class="ec-msg ec-you" data-step="5" data-a="pop"><span class="ec-thumb"><svg class="i"><use href="#thumb"/></svg></span><div><p>“Vou!” <em class="ev-tag">Deu match!</em></p><div class="ec-n"><b data-count="27471">27.471</b><span>inscritos</span></div></div></div>
     </div>
     <div class="ev-end" data-step="6"><span class="ev-rob" data-avatar="roberto"></span><span><b>E o Roberto?</b> A Carla quer que ele seja o próximo a dizer “vou!”.</span></div>
     <div class="notes">
       <p class="cue">Cliques 1 e 2: campanhas e disparos. Cliques 3 a 5: a conversa (o convite da Carla, os Robertos e a resposta "vou!"). Clique 6: o Roberto.</p>
       <p>"Agora, só o mundo da Carla: eventos e reuniões. Foram 102 campanhas, mais da metade do ano, com 499 disparos."</p>
       <p>"A Carla mandou 114.481 convites: 'Oi! Vem para o nosso evento?'. Para 27.456 Robertos. Em média, mais de quatro mensagens por pessoa, entre convite, lembrete e o famoso 'não esquece, hein!'."</p>
-      <p>"E a resposta? Deu match: 27.471 disseram 'vou!', em 54 eventos. Dá, em média, 509 'vou!' por evento."</p>
+      <p>"E a resposta? Deu match: 27.471 inscritos disseram 'vou!'."</p>
       <p>"E o Roberto? A Carla quer que ele seja o próximo a dizer 'vou'. Mas nem toda campanha é evento."</p>
     </div>
   </section>
@@ -3090,33 +3102,8 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <p>"Entre os grupos, o campeão foi o dos inscritos no Congresso de Inovação de 2023, com 4.288 contatos. Em segundo, os contatos inativados por falta de atualização, com 3.353. Em terceiro, os Representantes de Inovação, com 2.118. Reparem: inovação, o tema do evento da Carla, aparece de novo."</p>
       <p class="cue">Clique 3: o público prioritário.</p>
       <p>"E um destaque: o MEI, a Mobilização Empresarial pela Inovação, público prioritário no nosso mapa, ganhou 1.076 contatos qualificados."</p>
-      <p class="cue">Gancho para o próximo slide: "E quem são as pessoas que dizem 'vou!' para os nossos eventos?"</p>
+      <p class="cue">Gancho para o próximo slide: "E, com o Roberto atualizado, olha o que fica possível…"</p>
       <p class="cue">Se perguntarem: MANT-0472, MANT-0420, MANT-0401 e MANT-0379 (MEI). A base é de 20.035 contatos únicos qualificados.</p>
-    </div>
-  </section>
-
-  <!-- DIAGNÓSTICO DE LEADS -->
-  <section class="slide bg-navy s-ldg" data-stage="3" data-hud="dark" data-act="Diagnóstico de leads">
-    <div class="lg-head">
-      <div class="kicker">Diagnóstico de leads · 2025 e 1º semestre de 2026</div>
-      <h2>Diagnóstico de leads gerados no CRM</h2>
-    </div>
-    <div class="lg-hero" data-step="1">
-      <span class="lg-hic"><svg class="i"><use href="#thumb"/></svg></span>
-      <small>Quem disse “vou!”</small>
-      <b data-count="35787">35.787</b><span class="lg-u">registros de inscrição</span>
-      <i class="lg-sep"></i>
-      <b data-count="85">85</b><span class="lg-u">eventos distintos</span>
-      <p>Cada inscrição é um lead: alguém que disse “vou!”.</p>
-    </div>
-    <div class="lg-grid"><div class="lg-c c1" data-step="2"><span class="lg-ic"><svg class="i"><use href="#sync"/></svg></span><small>Segundo encontro</small><b data-count="2899">2.899</b><span class="lg-t">pessoas participaram de mais de um evento</span><em class="lg-pct">voltaram para outro encontro</em></div><div class="lg-c c2" data-step="2"><span class="lg-ic"><svg class="i"><use href="#star"/></svg></span><small>Os encontros mais disputados</small><b data-count="20002">20.002</b><span class="lg-t">inscrições nos cinco principais eventos</span><div class="lg-bar"><i style="--w:55.9%"></i></div><em class="lg-pct">55,9% de todos os registros</em></div><div class="lg-c c3" data-step="3"><span class="lg-ic"><svg class="i"><use href="#badge"/></svg></span><small>Perfil completo</small><b data-count="30966">30.966</b><span class="lg-t">registros com CPF</span><div class="lg-bar"><i style="--w:86.5%"></i></div><em class="lg-pct">86,5% dos registros</em></div><div class="lg-c c4" data-step="3"><span class="lg-ic"><svg class="i"><use href="#mobile"/></svg></span><small>Pronto para conversar</small><b data-count="24734">24.734</b><span class="lg-t">registros com telefone celular</span><div class="lg-bar"><i style="--w:69.1%"></i></div><em class="lg-pct">69,1%: quase 7 em cada 10</em></div></div>
-    <div class="notes">
-      <p class="cue">Clique 1: o total. Clique 2: quem voltou e os eventos mais concorridos. Clique 3: os dados que vêm junto.</p>
-      <p>"E quem são as pessoas que dizem 'vou!' para os nossos eventos? Fizemos um diagnóstico dos leads gerados no CRM, em 2025 e no primeiro semestre de 2026. Lead é quem demonstrou interesse: no nosso app, é quem curtiu de volta."</p>
-      <p>"Foram 35.787 registros de inscrição, em 85 eventos diferentes."</p>
-      <p>"2.899 pessoas participaram de mais de um evento: depois do primeiro encontro, quiseram outro. E só os cinco principais eventos reuniram 20.002 inscrições, mais da metade de tudo."</p>
-      <p>"E os dados vêm junto: 30.966 registros têm CPF, 86,5%, e 24.734 têm celular, quase sete em cada dez."</p>
-      <p>"E, com o Roberto atualizado e o celular no cadastro, olha o que fica possível…"</p>
     </div>
   </section>
 
@@ -3269,21 +3256,25 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
   </section>
 
   <!-- 19a SAC: QUANDO O OUTRO PUXA CONVERSA -->
-  <section class="slide bg-paper s-sac" data-stage="5" data-hud="light" data-act="SAC · Atendimento ao Cidadão">
+  <section class="slide bg-paper s-sac" data-stage="5" data-hud="light" data-act="SAC e Ouvidoria">
     <div class="sc-left">
-      <div class="kicker">No CRM também tem o SAC</div>
+      <div class="kicker">No CRM também tem SAC e Ouvidoria</div>
       <h2>E quando é o outro que puxa conversa?</h2>
-      <p class="sc-lead">O <b>SAC</b>, Serviço de Atendimento ao Cidadão, também está no CRM. Quem escreve para a gente recebe a resposta por e-mail, e cada conversa vira histórico.</p>
+      <p class="sc-lead">O <b>SAC</b>, Serviço de Atendimento ao Cidadão, e a <b>Ouvidoria</b> também estão no CRM. Quem escreve para a gente recebe a resposta por e-mail, e cada conversa vira histórico.</p>
+      <div class="sc-who">
+        <div><b>SAC</b><span>informações, solicitações, sugestões e elogios</span></div>
+        <div><b>Ouvidoria</b><span>denúncias, reclamações e críticas</span></div>
+      </div>
       <div class="sc-steps">
-        <div class="sc-st" data-step="1"><span class="sc-n">1</span><div><b>Alguém escreve para a gente</b><small>O cidadão escreve em busca de informações, ou com solicitações, sugestões e elogios.</small></div></div>
-        <div class="sc-st" data-step="2"><span class="sc-n">2</span><div><b>O SAC responde por e-mail</b><small>O Serviço de Atendimento ao Cidadão responde pelo CRM.</small></div></div>
+        <div class="sc-st" data-step="1"><span class="sc-n">1</span><div><b>Alguém escreve para a gente</b><small>Com uma dúvida, um pedido, um elogio ou uma reclamação.</small></div></div>
+        <div class="sc-st" data-step="2"><span class="sc-n">2</span><div><b>O SAC ou a Ouvidoria responde por e-mail</b><small>Cada um cuida do seu tipo de conversa, direto pelo CRM.</small></div></div>
         <div class="sc-st" data-step="3"><span class="sc-n">3</span><div><b>Tudo vira histórico</b><small>O atendimento fica registrado no CRM e ajuda a conhecer melhor cada pessoa.</small></div></div>
       </div>
     </div>
     <div class="sc-pc" aria-hidden="true">
       <div class="sc-mon">
         <div class="sc-win">
-          <div class="sc-bar"><i></i><i></i><i></i><span>CRM · SAC · Caixa de atendimento</span></div>
+          <div class="sc-bar"><i></i><i></i><i></i><span>CRM · SAC e Ouvidoria · Caixa de atendimento</span></div>
           <div class="sc-top"><span class="sc-ic"><svg class="i"><use href="#mail"/></svg></span><div><b>Materiais do evento de inovação</b><small>SAC · Serviço de Atendimento ao Cidadão</small></div><em>2 e-mails</em></div>
           <div class="sc-mails">
             <div class="sc-mail" data-step="1" data-a="pop"><div class="sc-mh"><span class="sc-av" data-avatar="roberto"></span><div><b>Roberto Lima</b><small>Indústria Beta · para: SAC</small></div></div><p>Olá! Participei do evento de inovação. Onde encontro os materiais apresentados?</p></div>
@@ -3303,10 +3294,11 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
     <div class="notes">
       <p class="cue">Marcador no alto: etapa 5, relacionamento sério.</p>
       <p>"E relacionamento sério é via de mão dupla. Às vezes, é o outro que puxa conversa."</p>
+      <p>"E, para isso, também temos no CRM o SAC, o Serviço de Atendimento ao Cidadão, e a Ouvidoria. O SAC recebe pedidos de informação, solicitações, sugestões e elogios. A Ouvidoria cuida de denúncias, reclamações e críticas."</p>
       <p class="cue">Clique 1: o e-mail do Roberto e o primeiro passo.</p>
-      <p>"Olhem o Roberto. Depois do evento, é ele que escreve para a gente: manda um e-mail pedindo os materiais que foram apresentados. É assim com o cidadão: ele procura o SAC em busca de informações, ou com solicitações, sugestões e elogios."</p>
+      <p>"Olhem o Roberto. Depois do evento, é ele que escreve para a gente: manda um e-mail pedindo os materiais que foram apresentados."</p>
       <p class="cue">Clique 2: a resposta do SAC.</p>
-      <p>"Quem responde, por e-mail, é o SAC, o nosso Serviço de Atendimento ao Cidadão, que também está no CRM."</p>
+      <p>"Como é um pedido de informação, quem responde, por e-mail, é o SAC. Se fosse uma reclamação ou uma denúncia, a conversa iria para a Ouvidoria, também pelo CRM."</p>
       <p class="cue">Clique 3: o registro no CRM.</p>
       <p>"E o atendimento fica registrado. Na próxima conversa, a gente já conhece a história do Roberto: o que ele perguntou, do que ele precisou, como foi atendido."</p>
       <p class="cue">Clique 4: o print do SAC 2026 no CRM.</p>
