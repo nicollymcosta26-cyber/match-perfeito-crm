@@ -698,7 +698,7 @@ kbd{font:700 20px/1 var(--body);padding:8px 12px;border-radius:10px;background:#
 .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
 @keyframes tdot{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-6px);opacity:1}}
 .wa-in{background:#fff;margin:8px 12px 16px;border-radius:999px;padding:14px 20px;font:500 18px/1 var(--body);color:#8696a0}
-/* telequalificação */
+/* qualificação de contatos */
 .qben{display:grid;grid-template-columns:1fr 1fr;gap:16px 26px}
 .qben div{display:flex;gap:14px;align-items:flex-start;font:600 24px/1.3 var(--body);color:var(--ink)}
 .qben svg.i,.pben svg.i{width:38px;height:38px;padding:7px;border-radius:50%;background:var(--ice);fill:var(--brand);flex:none}
@@ -2003,7 +2003,7 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 .s-diag .dg-src{position:absolute;left:120px;right:120px;bottom:56px;font:600 20px/1.3 var(--body);color:#8fa6cf}
 .s-n26b .n7-tag{display:inline-block;margin-left:12px;padding:5px 11px;border-radius:999px;background:#ffe9a8;color:#6b4a00;font:800 15px/1 var(--body);font-style:normal;letter-spacing:.02em;vertical-align:middle}
 
-/* telequalificação: meta batida */
+/* qualificação de contatos: meta batida */
 .s-qual .q-num{position:relative}
 .s-qual .q-num em{font-style:normal;font-weight:800;color:#ffe27a}
 .s-qual .q-stamp{position:absolute;right:-18px;top:-26px;display:flex;align-items:center;gap:8px;padding:10px 18px;border:4px solid #fff;border-radius:14px;background:#1f9d63;color:#fff;font:800 24px/1 var(--display);font-style:normal;letter-spacing:.04em;box-shadow:0 16px 30px -16px rgba(0,0,0,.6);transform:rotate(-8deg) scale(1.8);opacity:0;transition:opacity .3s 1.6s,transform .55s cubic-bezier(.3,1.7,.45,1) 1.6s}
@@ -2050,7 +2050,7 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 .s-tqarea .ta-r.top .l{font-size:24px}
 .s-qual .q-num span{text-wrap:balance}
 
-/* telequalificação: crachás */
+/* qualificação de contatos: crachás */
 .s-tqcr .cr-head{position:absolute;left:120px;top:146px;width:1680px;display:flex;flex-direction:column;gap:18px}
 .s-tqcr .cr-head h2{font-size:70px;line-height:1.02}
 .s-tqcr .cr-row{position:absolute;left:0;right:0;top:300px;display:flex;justify-content:center;gap:80px}
@@ -2260,26 +2260,45 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
 .s-sac .sc-pwin .pt-bar span{margin-left:10px;font:700 15px/1 var(--body);color:#5f7299}
 .s-sac .sc-cap{top:-76px}
 
-/* dados gerais 2026 */
-.s-n26 .y7-row{top:396px}
-.s-n26 .y7-row .y6-c{height:400px}
-.s-n26 .y7-ents{margin-top:auto;display:flex;flex-direction:column;gap:7px}
-.s-n26 .y7-e{display:grid;grid-template-columns:62px 1fr 46px;align-items:center;gap:8px;font:700 16px/1 var(--body);color:#b9d3f2}
-.s-n26 .y7-e i{display:block;height:10px;width:0;border-radius:6px;background:#5fd0ff;transition:width 1s cubic-bezier(.3,.7,.2,1) .7s}
-.s-n26 .y6-c.on .y7-e i{width:var(--w)}
-.s-n26 .y7-e b{text-align:right;color:#fff;font-weight:800}
-.s-n26 .y7-types{position:absolute;left:120px;right:120px;top:830px;padding:18px 26px 20px;border-radius:24px;background:rgba(255,255,255,.08);border:1.5px solid rgba(143,220,255,.28)}
-.s-n26 .y7-th{display:flex;align-items:center;justify-content:space-between}
-.s-n26 .y7-th small{font:800 17px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#8fdcff}
-.s-n26 .y7-hot{padding:8px 16px;border-radius:999px;background:#ffe27a;color:#3a2a00;font:700 19px/1 var(--body)}
-.s-n26 .y7-hot b{font-weight:800}
-.s-n26 .y7-bar{display:flex;gap:3px;height:22px;margin-top:12px}
-.s-n26 .y7-bar i{display:block;height:100%;width:0;border-radius:6px;background:rgba(143,220,255,.35);transition:width .9s cubic-bezier(.3,.7,.2,1) calc(.3s + var(--k)*.06s)}
-.s-n26 .y7-bar i.hot{background:linear-gradient(90deg,#ffd54a,#ffb703)}
-.s-n26 .y7-types.on .y7-bar i{width:var(--w)}
-.s-n26 .y7-leg{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:10px;font:600 17px/1.2 var(--body);color:#b9d3f2}
-.s-n26 .y7-leg b{color:#fff;font-weight:800}
-.s-n26 .y7-leg .hot,.s-n26 .y7-leg .hot b{color:#ffd54a}
+/* números gerais 2026 */
+.s-n26 .gn-head{position:absolute;left:120px;top:146px;width:1680px;display:flex;flex-direction:column;gap:18px}
+.s-n26 .gn-head h2{font-size:70px;line-height:1.02}
+.s-n26 .gn-kpis{position:absolute;left:120px;top:330px;width:960px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.s-n26 .gn-k{position:relative;height:200px;box-sizing:border-box;padding:20px 22px;border-radius:26px;color:#fff;display:flex;flex-direction:column;box-shadow:0 24px 44px -26px rgba(0,0,0,.65)}
+.s-n26 .gn-k.t1{background:linear-gradient(145deg,#3d7cf0,#2148a0)}
+.s-n26 .gn-k.t2{background:linear-gradient(145deg,#38c2f2,#1679c4)}
+.s-n26 .gn-k.t3{background:linear-gradient(145deg,#ff8395,#e0435c)}
+.s-n26 .gn-k.t4{background:linear-gradient(145deg,#2bc4b4,#0f8478)}
+.s-n26 .gn-k.t5{background:linear-gradient(145deg,#ffe07a,#ffb703);color:#3a2a00}
+.s-n26 .gn-k.t6{background:linear-gradient(145deg,#3fcf7d,#17864a)}
+.s-n26 .gn-ic{position:absolute;right:16px;top:16px;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.2);color:inherit}
+.s-n26 .gn-ic svg{width:24px;height:24px;fill:currentColor}
+.s-n26 .gn-cap{max-width:220px;font:800 16px/1.2 var(--body);letter-spacing:.02em;opacity:.95}
+.s-n26 .gn-k b{margin-top:auto;font:800 58px/.95 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.s-n26 .gn-k b em{font-style:normal;font-size:.48em;letter-spacing:-.01em}
+.s-n26 .gn-l{margin-top:6px;font:800 20px/1.1 var(--body)}
+.s-n26 .gn-sub{margin-top:4px;font:600 16px/1.2 var(--body);opacity:.85}
+.s-n26 .gn-card{position:absolute;padding:22px 28px;border-radius:26px;background:rgba(255,255,255,.08);border:1.5px solid rgba(143,220,255,.22)}
+.s-n26 .gn-ct{display:flex;align-items:baseline;gap:14px;font:800 22px/1 var(--body);color:#fff}
+.s-n26 .gn-ct em{font:800 14px/1 var(--body);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:#8fdcff}
+.s-n26 .gn-ent{left:120px;top:774px;width:960px;height:236px;box-sizing:border-box}
+.s-n26 .gn-e{display:grid;grid-template-columns:92px 1fr 64px;align-items:center;gap:14px;margin-top:16px;font:800 21px/1 var(--body);color:#fff}
+.s-n26 .gn-e:first-of-type{margin-top:18px}
+.s-n26 .gn-e i{display:block;height:16px;width:0;border-radius:8px;background:linear-gradient(90deg,#2fb4ea,#8fdcff);transition:width 1s cubic-bezier(.3,.7,.2,1) calc(.2s + var(--k)*.1s)}
+.s-n26 .gn-ent.on .gn-e i{width:var(--w)}
+.s-n26 .gn-e b{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.s-n26 .gn-types{left:1110px;right:120px;top:330px;height:680px;box-sizing:border-box;display:flex;flex-direction:column}
+.s-n26 .gn-t{display:grid;grid-template-columns:1fr auto;row-gap:8px;margin-top:23px;font:600 21px/1 var(--body);color:#dbe9fb}
+.s-n26 .gn-t:first-of-type{margin-top:20px}
+.s-n26 .gn-t b{font:800 22px/1 var(--body);color:#fff;font-variant-numeric:tabular-nums}
+.s-n26 .gn-t i{grid-column:1/-1;display:block;height:12px;width:0;border-radius:6px;background:rgba(143,220,255,.45);transition:width .9s cubic-bezier(.3,.7,.2,1) calc(.2s + var(--k)*.07s)}
+.s-n26 .gn-t.hot span,.s-n26 .gn-t.hot b{color:#ffd54a;font-weight:800}
+.s-n26 .gn-t.hot i{background:linear-gradient(90deg,#ffb703,#ffd54a)}
+.s-n26 .gn-types.on .gn-t i{width:var(--w)}
+.s-n26 .gn-52{margin-top:auto;display:flex;align-items:center;gap:16px;padding:14px 20px;border-radius:18px;background:#ffe27a;color:#3a2a00}
+.s-n26 .gn-52 b{font:800 46px/1 var(--display);letter-spacing:-.03em}
+.s-n26 .gn-52 span{font:800 19px/1.2 var(--body)}
+.s-n26 .gn-52 small{display:block;margin-top:3px;font:600 16px/1 var(--body);opacity:.8}
 /* foco em eventos */
 .s-ev .ev-head{position:absolute;left:120px;top:146px;width:1680px;display:flex;flex-direction:column;gap:18px}
 .s-ev .ev-head h2{font-size:70px;line-height:1.02}
@@ -2290,15 +2309,29 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
 .s-ev .ev-k b{display:block;font:800 80px/.9 var(--display);letter-spacing:-.04em;color:var(--brand);font-variant-numeric:tabular-nums}
 .s-ev .ev-k div > span{display:block;margin-top:6px;font:800 28px/1.1 var(--body);color:var(--ink)}
 .s-ev .ev-k small{display:block;margin-top:6px;font:600 19px/1.3 var(--body);color:var(--muted)}
-.s-ev .ev-fun{position:absolute;left:760px;right:120px;top:360px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.s-ev .ev-f{display:flex;align-items:baseline;justify-content:center;gap:18px;height:150px;align-items:center;color:#fff;clip-path:polygon(0 0,100% 0,94% 100%,6% 100%)}
-.s-ev .ev-f b{font:800 76px/1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.s-ev .ev-f span{font:800 30px/1 var(--body)}
-.s-ev .ev-f.f1{width:100%;background:#8fc4f0;color:var(--navy)}
-.s-ev .ev-f.f2{width:82%;background:#2f7fe0}
-.s-ev .ev-f.f3{width:64%;background:linear-gradient(135deg,#244aa2,#0f2a66);box-shadow:0 26px 50px -24px rgba(5,20,60,.7)}
-.s-ev .ev-f.f3 b{color:#8fdcff}
-.s-ev .ev-tbd{opacity:.85;letter-spacing:.02em}
+.s-ev .ev-chat{position:absolute;left:760px;right:120px;top:330px;height:560px;box-sizing:border-box;padding:0 30px 26px;border-radius:34px;background:#fff;box-shadow:0 30px 60px -36px rgba(8,30,90,.6);display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.s-ev .ec-top{display:flex;align-items:center;gap:16px;margin:0 -30px;padding:16px 30px;background:var(--ice);border-bottom:1.5px solid #d6ecfa}
+.s-ev .ec-av{width:54px;height:54px;border-radius:50%;overflow:hidden;background:#e8f2ff;display:block;flex:none}
+.s-ev .ec-av svg{width:100%;height:100%;display:block}
+.s-ev .ec-top b{display:block;font:800 26px/1 var(--body);color:var(--ink)}
+.s-ev .ec-top small{display:block;margin-top:5px;font:600 17px/1 var(--body);color:var(--muted)}
+.s-ev .ec-msg p{margin:0;font:700 25px/1.2 var(--body)}
+.s-ev .ec-msg.ec-me{align-self:flex-end;max-width:640px;padding:18px 26px;border-radius:28px 28px 8px 28px;color:#fff;background:linear-gradient(135deg,#3d7cf0,#2148a0)}
+.s-ev .ec-n{display:flex;align-items:baseline;gap:14px;margin-top:6px}
+.s-ev .ec-n b{font:800 60px/1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.s-ev .ec-n span{font:800 24px/1 var(--body)}
+.s-ev .ec-msg.ec-me .ec-n b{color:#bfe6ff}
+.s-ev .ec-sys{align-self:center;display:flex;align-items:center;gap:10px;padding:10px 22px;border-radius:999px;background:var(--ice);color:var(--brand);font:700 24px/1 var(--body)}
+.s-ev .ec-sys svg{width:28px;height:28px;fill:currentColor}
+.s-ev .ec-sys b{font-weight:800}
+.s-ev .ec-msg.ec-you{align-self:flex-start;display:flex;gap:20px;align-items:flex-start;max-width:820px;padding:20px 28px;border-radius:28px 28px 28px 8px;color:#fff;background:linear-gradient(135deg,#183a8c,#0b1d4f);box-shadow:0 24px 44px -24px rgba(5,20,60,.7)}
+.s-ev .ec-thumb{flex:none;width:72px;height:72px;border-radius:22px;display:grid;place-items:center;background:#ffe27a;color:#3a2a00}
+.s-ev .ec-thumb svg{width:38px;height:38px;fill:currentColor}
+.s-ev .ec-msg.ec-you p{display:flex;align-items:center;gap:14px;font-size:30px}
+.s-ev .ec-msg.ec-you .ec-n b{font-size:76px;color:#8fdcff}
+.s-ev .ec-msg.ec-you small{display:block;margin-top:6px;font:600 21px/1.3 var(--body);color:#dbe9fb}
+.s-ev .ec-msg.ec-you strong{color:#ffe27a;font-weight:800}
+.s-ev .ev-tag{display:inline-block;width:max-content;padding:6px 14px;border-radius:999px;background:#ffe27a;color:#3a2a00;font:800 18px/1 var(--body);font-style:normal;letter-spacing:.06em;text-transform:uppercase}
 .s-ev .ev-end{position:absolute;left:0;right:0;bottom:48px;margin:0 auto;width:max-content;display:flex;align-items:center;gap:16px;padding:10px 30px 10px 10px;border-radius:999px;background:var(--navy);color:#fff;font:600 27px/1 var(--body);box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
 .s-ev .ev-end b{color:#8fdcff;font-weight:800}
 .s-ev .ev-rob{width:58px;height:58px;border-radius:50%;overflow:hidden;background:#e8f2ff;display:block}
@@ -2307,6 +2340,44 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
 .s-n26b .n7-theme{left:120px;right:120px;height:600px}
 .s-n26b .n7-h .l{font-size:28px}.s-n26b .n7-h .v{font-size:34px}
 .s-n26b .n7-h.top .l{font-size:31px}.s-n26b .n7-h.top .v{font-size:44px}
+
+/* diagnóstico de leads */
+.s-ldg .lg-head{position:absolute;left:120px;top:146px;width:1680px;display:flex;flex-direction:column;gap:18px}
+.s-ldg .lg-head h2{font-size:70px;line-height:1.02}
+.s-ldg .lg-hero{position:absolute;left:120px;top:340px;width:560px;height:660px;box-sizing:border-box;padding:36px 40px;border-radius:32px;color:#fff;background:linear-gradient(160deg,#2a56b8,#0f2a66);border:1.5px solid rgba(143,220,255,.3);box-shadow:0 30px 60px -30px rgba(0,0,0,.6);display:flex;flex-direction:column}
+.s-ldg .lg-hic{position:absolute;right:32px;top:32px;width:76px;height:76px;border-radius:22px;display:grid;place-items:center;background:#ffe27a;color:#3a2a00}
+.s-ldg .lg-hic svg{width:40px;height:40px;fill:currentColor}
+.s-ldg .lg-hero small{font:800 18px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#8fdcff}
+.s-ldg .lg-hero b{margin-top:22px;font:800 112px/.9 var(--display);letter-spacing:-.045em;color:#8fdcff;font-variant-numeric:tabular-nums}
+.s-ldg .lg-hero .lg-u{margin-top:8px;font:800 32px/1 var(--body)}
+.s-ldg .lg-sep{display:block;width:100%;height:2px;margin:30px 0 6px;background:rgba(143,220,255,.25)}
+.s-ldg .lg-hero p{margin:auto 0 0;font:600 24px/1.3 var(--body);color:#dbe9fb}
+.s-ldg .lg-grid{position:absolute;left:720px;right:120px;top:340px;height:660px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:20px}
+.s-ldg .lg-c{position:relative;padding:26px 30px;border-radius:28px;background:rgba(255,255,255,.08);border:1.5px solid rgba(143,220,255,.22);display:flex;flex-direction:column}
+.s-ldg .lg-ic{position:absolute;right:24px;top:24px;width:56px;height:56px;border-radius:17px;display:grid;place-items:center;background:rgba(143,220,255,.14);color:#8fdcff}
+.s-ldg .lg-ic svg{width:30px;height:30px;fill:currentColor}
+.s-ldg .lg-c small{font:800 17px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#8fdcff}
+.s-ldg .lg-c b{margin-top:18px;font:800 84px/.95 var(--display);letter-spacing:-.04em;color:#fff;font-variant-numeric:tabular-nums}
+.s-ldg .lg-t{margin-top:10px;font:700 24px/1.25 var(--body);color:#fff;max-width:440px}
+.s-ldg .lg-bar{margin-top:auto;height:14px;border-radius:8px;background:rgba(143,220,255,.16);overflow:hidden}
+.s-ldg .lg-bar i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#ffb703,#ffd54a);transition:width 1.1s cubic-bezier(.3,.7,.2,1) .5s}
+.s-ldg .lg-c.on .lg-bar i{width:var(--w)}
+.s-ldg .lg-pct{margin-top:10px;font:700 19px/1 var(--body);font-style:normal;color:#ffd54a}
+.s-ldg .lg-c > .lg-pct:last-child:not(.lg-bar + .lg-pct){margin-top:auto}
+
+.s-ldg .lg-c{border:0;box-shadow:0 24px 44px -26px rgba(0,0,0,.65)}
+.s-ldg .lg-c.c1{background:linear-gradient(145deg,#ff8395,#e0435c)}
+.s-ldg .lg-c.c2{background:linear-gradient(145deg,#2bc4b4,#0f8478)}
+.s-ldg .lg-c.c3{background:linear-gradient(145deg,#3fcf7d,#17864a)}
+.s-ldg .lg-c.c4{background:linear-gradient(145deg,#ffe07a,#ffb703);color:#3a2a00}
+.s-ldg .lg-c small,.s-ldg .lg-c .lg-pct{color:inherit;opacity:.95}
+.s-ldg .lg-c b,.s-ldg .lg-c .lg-t{color:inherit}
+.s-ldg .lg-c{color:#fff}
+.s-ldg .lg-c .lg-ic{background:rgba(255,255,255,.22);color:inherit}
+.s-ldg .lg-c .lg-bar{background:rgba(255,255,255,.28)}
+.s-ldg .lg-c .lg-bar i{background:#fff}
+.s-ldg .lg-c.c4 .lg-bar{background:rgba(58,42,0,.18)}
+.s-ldg .lg-c.c4 .lg-bar i{background:#3a2a00}
 </style>
 </head>
 <body>
@@ -2693,33 +2764,23 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
 
   <!-- 09a RESULTADOS DE 2026 -->
   <section class="slide bg-navy s-n26" data-stage="2" data-hud="dark" data-act="Grandes números · 2026">
-    <div class="y6-head">
-      <div class="kicker">Grandes números · 2026 · dados gerais</div>
+    <div class="gn-head">
+      <div class="kicker">Retrospectiva 2026 · números gerais</div>
       <h2>Agora, multiplique a história da Carla por 195</h2>
     </div>
-    <div class="y6-track" aria-hidden="true"><i class="y6-fill"></i><span class="y6-dot d1"></span><span class="y6-dot d2"></span><span class="y6-dot d3"></span><span class="y6-dot d4"></span><span class="y6-dot d5"></span><span class="y6-tok" data-avatar="carla"></span></div>
-    <div class="y6-row y7-row">
-      <div class="y6-c" data-step="1"><small>1 · O convite</small><span class="y6-ic"><svg class="i"><use href="#cal"/></svg></span><b data-count="195">195</b><span class="y6-l">campanhas</span><p>195 histórias como a da Carla</p></div>
-      <div class="y6-c" data-step="2"><small>2 · Os disparos</small><span class="y6-ic"><svg class="i"><use href="#sync"/></svg></span><b data-count="1108">1.108</b><span class="y6-l">disparos</span><div class="y7-ents"><div class="y7-e"><span>CNI</span><i style="--w:100.0%"></i><b>822</b></div><div class="y7-e"><span>SENAI</span><i style="--w:15.2%"></i><b>125</b></div><div class="y7-e"><span>SESI</span><i style="--w:14.8%"></i><b>122</b></div><div class="y7-e"><span>IEL</span><i style="--w:4.7%"></i><b>39</b></div></div></div>
-      <div class="y6-c" data-step="3"><small>3 · As mensagens</small><span class="y6-ic"><svg class="i"><use href="#mail"/></svg></span><b><span data-count="5">5</span><em> milhões</em></b><span class="y6-l">de e-mails enviados</span><p>5.079.428 no total</p></div>
-      <div class="y6-c" data-step="4"><small>4 · Os Robertos</small><span class="y6-ic"><svg class="i"><use href="#group"/></svg></span><b data-count="78130">78.130</b><span class="y6-l">pessoas diferentes</span><p>contatos únicos</p><p class="y6-sub">cada um foi acionado, em média, <strong>5,4 vezes</strong></p></div>
-      <div class="y6-c" data-step="5"><small>5 · Visualizou</small><span class="y6-ic y6-seen">✓✓</span><b><span data-count="42.9" data-dec="1">42,9</span><em>%</em></b><span class="y6-l">abriram a mensagem</span><p>taxa de abertura média: mais de 4 em cada 10</p></div>
-    </div>
-    <div class="y7-types" data-step="6">
-      <div class="y7-th"><small>Tipos de campanha</small><span class="y7-hot"><b>52%</b> das campanhas são eventos e reuniões</span></div>
-      <div class="y7-bar"><i class="hot" style="--w:38.97%;--k:0" title="Evento 76"></i><i class="hot" style="--w:13.33%;--k:1" title="Reunião 26"></i><i class="" style="--w:13.33%;--k:2" title="Publicação/periódico 26"></i><i class="" style="--w:12.82%;--k:3" title="Promocional 25"></i><i class="" style="--w:11.28%;--k:4" title="Institucional 22"></i><i class="" style="--w:5.64%;--k:5" title="Webinar/live 11"></i><i class="" style="--w:2.56%;--k:6" title="Atualização cadastral 5"></i><i class="" style="--w:2.05%;--k:7" title="Pesquisa 4"></i></div>
-      <div class="y7-leg"><span class="hot"><b>76</b> Evento</span><span class="hot"><b>26</b> Reunião</span><span class=""><b>26</b> Publicação/periódico</span><span class=""><b>25</b> Promocional</span><span class=""><b>22</b> Institucional</span><span class=""><b>11</b> Webinar/live</span><span class=""><b>5</b> Atualização cadastral</span><span class=""><b>4</b> Pesquisa</span></div>
+    <div class="gn-kpis"><div class="gn-k t1" data-step="1"><span class="gn-ic"><svg class="i"><use href="#cal"/></svg></span><small class="gn-cap">Convites para um encontro</small><b><span data-count="195">195</span></b><span class="gn-l">campanhas</span><small class="gn-sub">195 histórias como a da Carla</small></div><div class="gn-k t2" data-step="1"><span class="gn-ic"><svg class="i"><use href="#sync"/></svg></span><small class="gn-cap">Vezes que apertamos “enviar”</small><b><span data-count="1108">1.108</span></b><span class="gn-l">disparos</span><small class="gn-sub">5,7 por campanha, em média</small></div><div class="gn-k t3" data-step="1"><span class="gn-ic"><svg class="i"><use href="#mail"/></svg></span><small class="gn-cap">“Oi, tudo bem?” na caixa de entrada</small><b><span data-count="5">5</span><em> milhões</em></b><span class="gn-l">de e-mails enviados</span><small class="gn-sub">5.079.428 no total</small></div><div class="gn-k t4" data-step="2"><span class="gn-ic"><svg class="i"><use href="#group"/></svg></span><small class="gn-cap">Robertos do outro lado</small><b><span data-count="78130">78.130</span></b><span class="gn-l">contatos únicos</span><small class="gn-sub">78 mil pessoas diferentes</small></div><div class="gn-k t5" data-step="2"><span class="gn-ic"><svg class="i"><use href="#history"/></svg></span><small class="gn-cap">Chamadas por Roberto</small><b><span data-count="5.4" data-dec="1">5,4</span><em> vezes</em></b><span class="gn-l">cada contato foi acionado</span><small class="gn-sub">em média, no ano</small></div><div class="gn-k t6" data-step="2"><span class="gn-ic"><svg class="i"><use href="#eye"/></svg></span><small class="gn-cap">Visualizou ✓✓</small><b><span data-count="42.9" data-dec="1">42,9</span><em>%</em></b><span class="gn-l">de abertura média</span><small class="gn-sub">mais de 4 em cada 10</small></div></div>
+    <div class="gn-card gn-ent" data-step="3"><small class="gn-ct">Quem mais puxou conversa <em>disparos por entidade</em></small><div class="gn-e"><span>CNI</span><i style="--w:100.0%;--k:0"></i><b>822</b></div><div class="gn-e"><span>SENAI</span><i style="--w:15.2%;--k:1"></i><b>125</b></div><div class="gn-e"><span>SESI</span><i style="--w:14.8%;--k:2"></i><b>122</b></div><div class="gn-e"><span>IEL</span><i style="--w:4.7%;--k:3"></i><b>39</b></div></div>
+    <div class="gn-card gn-types" data-step="4"><small class="gn-ct">O encontro preferido <em>tipos de campanha</em></small><div class="gn-t hot"><span>Evento</span><b>76</b><i style="--w:100.0%;--k:0"></i></div><div class="gn-t hot"><span>Reunião</span><b>26</b><i style="--w:34.2%;--k:1"></i></div><div class="gn-t"><span>Publicação/periódico</span><b>26</b><i style="--w:34.2%;--k:2"></i></div><div class="gn-t"><span>Campanha promocional</span><b>25</b><i style="--w:32.9%;--k:3"></i></div><div class="gn-t"><span>Campanha institucional</span><b>22</b><i style="--w:28.9%;--k:4"></i></div><div class="gn-t"><span>Webinar/live</span><b>11</b><i style="--w:14.5%;--k:5"></i></div><div class="gn-t"><span>Atualização cadastral</span><b>5</b><i style="--w:6.6%;--k:6"></i></div><div class="gn-t"><span>Pesquisa</span><b>4</b><i style="--w:5.3%;--k:7"></i></div>
+      <div class="gn-52"><b>52%</b><span>são eventos e reuniões: o tipo de encontro da Carla é o favorito<small>102 das 195 campanhas</small></span></div>
     </div>
     <div class="notes">
-      <p class="cue">Um clique por estação: a Carla anda pela trilha e cada número aparece. É a mesma jornada do slide 8, agora somando o ano inteiro. O último clique mostra os tipos de campanha.</p>
-      <p>"E se a gente multiplicar a história da Carla pelo ano inteiro? Em 2026, foram 195 campanhas: 195 histórias como a da Carla."</p>
-      <p>"Essas campanhas tiveram 1.108 disparos. A CNI fez 822, o SENAI, 125, o SESI, 122, e o IEL, 39."</p>
-      <p>"Foram mais de 5 milhões de e-mails enviados: exatamente 5.079.428."</p>
-      <p>"Do outro lado, 78.130 pessoas diferentes: 78 mil Robertos. E cada uma delas foi acionada, em média, 5,4 vezes no ano."</p>
-      <p>"E elas visualizaram: a taxa de abertura média foi de 42,9%. Mais de quatro em cada dez abrem o que a gente envia."</p>
-      <p class="cue">Último clique: os tipos de campanha.</p>
-      <p>"E que campanhas são essas? Evento lidera, com 76. Depois vêm reuniões e publicações, com 26 cada, campanhas promocionais, 25, e institucionais, 22. Somando eventos e reuniões, são 52% das campanhas: mais da metade."</p>
-      <p>"E é justamente o mundo da Carla. Vamos olhar só para os eventos e reuniões."</p>
+      <p class="cue">Clique 1: os três quadros de cima. Clique 2: os três de baixo. Clique 3: quem mais puxou conversa. Clique 4: o encontro preferido.</p>
+      <p>"Sabe a retrospectiva que os aplicativos mostram no fim do ano? Esta é a nossa. Vamos multiplicar a história da Carla pelo ano inteiro."</p>
+      <p>"Foram 195 convites para um encontro: 195 campanhas, 195 histórias como a da Carla. A gente apertou 'enviar' 1.108 vezes. E mandou mais de 5 milhões de 'oi, tudo bem?': exatamente 5.079.428 e-mails."</p>
+      <p>"Do outro lado, 78.130 Robertos, pessoas diferentes. Cada um foi chamado, em média, 5,4 vezes no ano. E eles visualizaram: 42,9% de abertura, mais de quatro em cada dez."</p>
+      <p>"Quem mais puxou conversa? A CNI, com 822 disparos. Depois o SENAI, com 125, o SESI, com 122, e o IEL, com 39."</p>
+      <p>"E qual o encontro preferido? O da Carla: evento lidera, com 76. Somando eventos e reuniões, são 102 das 195 campanhas: 52%, mais da metade."</p>
+      <p>"Então vamos olhar só para esse mundo: o mundo da Carla."</p>
     </div>
   </section>
 
@@ -2730,20 +2791,21 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <h2>O mundo da Carla: eventos e reuniões</h2>
     </div>
     <div class="ev-left">
-      <div class="ev-k" data-step="1"><span class="ev-ic"><svg class="i"><use href="#cal"/></svg></span><div><b data-count="102">102</b><span>campanhas</span><small>eventos e reuniões: 52% do total</small></div></div>
-      <div class="ev-k" data-step="2"><span class="ev-ic"><svg class="i"><use href="#sync"/></svg></span><div><b data-count="499">499</b><span>disparos</span><small>convites, lembretes e confirmações</small></div></div>
+      <div class="ev-k" data-step="1"><span class="ev-ic"><svg class="i"><use href="#cal"/></svg></span><div><b data-count="102">102</b><span>campanhas</span><small>102 convites como o da Carla</small></div></div>
+      <div class="ev-k" data-step="2"><span class="ev-ic"><svg class="i"><use href="#sync"/></svg></span><div><b data-count="499">499</b><span>disparos</span><small>convite, lembrete e “não esquece, hein!”</small></div></div>
     </div>
-    <div class="ev-fun">
-      <div class="ev-f f1" data-step="3"><b data-count="114481">114.481</b><span>envios</span></div>
-      <div class="ev-f f2" data-step="4"><b data-count="27456">27.456</b><span>contatos</span></div>
-      <div class="ev-f f3" data-step="5" data-a="pop"><b class="ev-tbd">X.XXX</b><span>disseram “vou!”</span></div>
+    <div class="ev-chat">
+      <div class="ec-top"><span class="ec-av" data-avatar="carla"></span><div><b>Carla</b><small>eventos e reuniões · 2026</small></div></div>
+      <div class="ec-msg ec-me" data-step="3"><p>“Oi! Vem para o nosso evento?”</p><div class="ec-n"><b data-count="114481">114.481</b><span>convites enviados</span></div></div>
+      <div class="ec-sys" data-step="4"><svg class="i"><use href="#group"/></svg><span>para <b data-count="27456">27.456</b> Robertos</span></div>
+      <div class="ec-msg ec-you" data-step="5" data-a="pop"><span class="ec-thumb"><svg class="i"><use href="#thumb"/></svg></span><div><p>“Vou!” <em class="ev-tag">Deu match!</em></p><div class="ec-n"><b data-count="27471">27.471</b><span>disseram “vou!”</span></div><small>em <strong>54 eventos</strong>: em média, <strong>509 por evento</strong></small></div></div>
     </div>
     <div class="ev-end" data-step="6"><span class="ev-rob" data-avatar="roberto"></span><span><b>E o Roberto?</b> A Carla quer que ele seja o próximo a dizer “vou!”.</span></div>
     <div class="notes">
-      <p class="cue">Clique 1 e 2: campanhas e disparos. Cliques 3 a 5: o funil, dos envios ao "vou!". Clique 6: o Roberto.</p>
+      <p class="cue">Cliques 1 e 2: campanhas e disparos. Cliques 3 a 5: a conversa (o convite da Carla, os Robertos e a resposta "vou!"). Clique 6: o Roberto.</p>
       <p>"Agora, só o mundo da Carla: eventos e reuniões. Foram 102 campanhas, mais da metade do ano, com 499 disparos."</p>
-      <p>"Elas somaram 114.481 envios, para 27.456 contatos: em média, mais de quatro envios por pessoa, entre convite, lembrete e confirmação."</p>
-      <p>"E X.XXX pessoas disseram 'vou!'."</p>
+      <p>"A Carla mandou 114.481 convites: 'Oi! Vem para o nosso evento?'. Para 27.456 Robertos. Em média, mais de quatro mensagens por pessoa, entre convite, lembrete e o famoso 'não esquece, hein!'."</p>
+      <p>"E a resposta? Deu match: 27.471 disseram 'vou!', em 54 eventos. Dá, em média, 509 'vou!' por evento."</p>
       <p>"E o Roberto? A Carla quer que ele seja o próximo a dizer 'vou'. Mas nem toda campanha é evento."</p>
     </div>
   </section>
@@ -2856,7 +2918,7 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
     <div class="nv-row" data-step="1" data-a="fade">
       <div class="nv-card" style="--r:-4deg"><div class="nv-in">
         <div class="nv-f"><span class="nv-q">?</span><b>Novidade 1</b><span class="nv-chip"><svg class="i"><use href="#thumb"/></svg>novo match</span></div>
-        <div class="nv-b"><div class="nv-top"><span class="nv-ic"><svg class="i"><use href="#phone"/></svg></span></div><div class="nv-tx"><b>Telequalificação</b><span>A meta do ano e uma base mais confiável</span><em><svg class="i"><use href="#thumb"/></svg>Fortalece o perfil</em></div><span class="nv-st">NOVO</span></div>
+        <div class="nv-b"><div class="nv-top"><span class="nv-ic"><svg class="i"><use href="#phone"/></svg></span></div><div class="nv-tx"><b>Qualificação de Contatos</b><span>A meta do ano e uma base mais confiável</span><em><svg class="i"><use href="#thumb"/></svg>Fortalece o perfil</em></div><span class="nv-st">NOVO</span></div>
       </div></div>
       <div class="nv-card" style="--r:2deg"><div class="nv-in">
         <div class="nv-f"><span class="nv-q">?</span><b>Novidade 2</b><span class="nv-chip"><svg class="i"><use href="#thumb"/></svg>novo match</span></div>
@@ -2876,12 +2938,12 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <p class="cue">Clique: os quatro cards entram virados, como perfis escondidos.</p>
       <p>"Temos quatro novos matches esperando por vocês, e cada um fortalece uma etapa do relacionamento. Vamos descobrir quais são?"</p>
       <p class="cue">Um clique por card: cada um vira e revela uma novidade, na mesma ordem dos próximos slides.</p>
-      <p>"Telequalificação, que fortalece o perfil. WhatsApp no CRM, que fortalece a conversa. Publicações, que mantêm a conversa viva. E Patrocínio, que consolida a relação. Vamos conhecer uma por uma, voltando à Carla e ao Roberto."</p>
+      <p>"Qualificação de Contatos, que fortalece o perfil. WhatsApp no CRM, que fortalece a conversa. Publicações, que mantêm a conversa viva. E Patrocínio, que consolida a relação. Vamos conhecer uma por uma, voltando à Carla e ao Roberto."</p>
     </div>
   </section>
 
-  <!-- 14 TELEQUALIFICAÇÃO -->
-  <section class="slide bg-paper s-qual" data-stage="3" data-hud="light" data-act="Novidades · Telequalificação">
+  <!-- 14 QUALIFICAÇÃO DE CONTATOS -->
+  <section class="slide bg-paper s-qual" data-stage="3" data-hud="light" data-act="Novidades · Qualificação de Contatos">
     <div class="ccard pcard" data-in="left" data-in-d=".2">
       <div class="hd"><span class="av" data-avatar="roberto"></span><div><b>Roberto Lima</b><small>persona de exemplo</small>
         <div class="status"><span class="st-old"><svg class="i"><use href="#x"/></svg> perfil desatualizado</span><span class="st-new"><svg class="i"><use href="#check"/></svg> perfil verificado</span></div></div></div>
@@ -2895,9 +2957,9 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <div class="scan"></div>
     </div>
     <div class="q-right stack" style="gap:28px">
-      <div class="kicker">Meta de telequalificação</div>
+      <div class="kicker">Meta de Qualificação de Contatos</div>
       <h2>Perfil desatualizado não dá match.</h2>
-      <p class="lead" style="font-size:30px">A Carla enviou o convite… e o e-mail voltou. A telequalificação confirma, atualiza e completa os dados dos contatos que mais importam para as nossas campanhas.</p>
+      <p class="lead" style="font-size:30px">A Carla enviou o convite… e o e-mail voltou. A qualificação de contatos confirma, atualiza e completa os dados dos contatos que mais importam para as nossas campanhas.</p>
       <div class="q-num" data-step="2"><b class="num" data-count="20035">20.035</b><span>contatos qualificados em 2026. <em>Meta concluída!</em> O objetivo do ano era de 17 a 20 mil.</span><i class="q-stamp"><svg class="i"><use href="#check"/></svg>META BATIDA</i></div>
       <div class="qben">
         <div data-step="3" style="--d:0s"><svg class="i"><use href="#check"/></svg>Campanhas que chegam às pessoas certas</div>
@@ -2911,7 +2973,7 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <p class="cue">Marcador no alto: etapa 3, primeira conversa. E ela não saiu como a Carla esperava.</p>
       <p>"A Carla enviou o convite… e o e-mail voltou. Lembram do Roberto? Ele mudou de empresa em 2023, virou diretor e trocou de telefone. No nosso cadastro, ele continuava igual a 2019. Perfil desatualizado não dá match. Lembram da escada? Sem o primeiro degrau, a informação completa, não tem como subir."</p>
       <p class="cue">Clique: o perfil do Roberto se atualiza com calma, campo a campo.</p>
-      <p>"É por isso que temos a telequalificação: ela confirma, atualiza e completa as informações dos nossos contatos."</p>
+      <p>"É por isso que temos a qualificação de contatos: ela confirma, atualiza e completa as informações dos nossos contatos."</p>
       <p>"Neste ano, com base no levantamento dos públicos estratégicos do CRM, a meta era qualificar entre 17 e 20 mil contatos. E a meta foi concluída: são 20.035 contatos qualificados. Meta batida!"</p>
       <p class="cue">Clique: a meta. Clique: os benefícios. Clique: a dica do cupido.</p>
       <p>"Com a base mais confiável, as campanhas chegam às pessoas certas, perdemos menos contatos, a segmentação fica mais precisa e os indicadores ficam mais confiáveis."</p>
@@ -2921,10 +2983,10 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
     </div>
   </section>
 
-  <!-- 15a TELEQUALIFICAÇÃO: OS CRACHÁS -->
-  <section class="slide bg-sky s-tqcr" data-stage="3" data-hud="light" data-act="Telequalificação · meta concluída">
+  <!-- 15a QUALIFICAÇÃO DE CONTATOS: OS CRACHÁS -->
+  <section class="slide bg-sky s-tqcr" data-stage="3" data-hud="light" data-act="Qualificação de Contatos">
     <div class="cr-head">
-      <div class="kicker">Telequalificação · meta concluída</div>
+      <div class="kicker">Qualificação de Contatos</div>
       <h2>Se os 20.035 fossem ao evento da Carla…</h2>
     </div>
     <div class="cr-row">
@@ -2979,11 +3041,11 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
     </div>
   </section>
 
-  <!-- 15b TELEQUALIFICAÇÃO: ONDE ATUAMOS -->
-  <section class="slide bg-paper s-tqarea" data-stage="3" data-hud="light" data-act="Telequalificação · onde atuamos">
+  <!-- 15b QUALIFICAÇÃO DE CONTATOS: ONDE ATUAMOS -->
+  <section class="slide bg-paper s-tqarea" data-stage="3" data-hud="light" data-act="Qualificação de Contatos · onde atuamos">
     <div class="ta-head">
-      <div class="kicker">Telequalificação · onde atuamos</div>
-      <h2>Para quem a telequalificação trabalhou</h2>
+      <div class="kicker">Qualificação de Contatos · onde atuamos</div>
+      <h2>Para quem a Qualificação de Contatos trabalhou</h2>
     </div>
     <div class="ta-card ta-dirs" data-step="1">
       <div class="ta-k">Contatos qualificados por área <em>encontre a sua</em></div>
@@ -2996,7 +3058,7 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
         <div class="pd p1"><b>4.288</b><span class="blk">1º</span></div>
         <div class="pd p3"><b>2.118</b><span class="blk">3º</span></div>
       </div>
-      <ol class="ta-names"><li><b>1º</b>Inscritos no Congresso de Inovação 2023</li><li><b>2º</b>Telequalificação 2026: contatos inativos (Rel. Mercado)</li><li><b>3º</b>Representantes de Inovação</li></ol>
+      <ol class="ta-names"><li><b>1º</b>Inscritos no Congresso de Inovação 2023</li><li><b>2º</b>Contatos inativados por falta de atualização</li><li><b>3º</b>Representantes de Inovação</li></ol>
       <div class="ta-mei" data-step="3" data-a="pop"><svg class="i"><use href="#star"/></svg><span><b>Público prioritário:</b> MEI, Mobilização Empresarial pela Inovação · <b>1.076</b> contatos</span></div>
     </div>
     <div class="notes">
@@ -3004,11 +3066,36 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <p class="cue">Clique 1: as áreas, em ordem.</p>
       <p>"A Diretoria de Governança Interna e Externa lidera, com 8.937 contatos qualificados, quase metade do total. Depois vêm Educação e Tecnologia, com 3.353, Saúde da Indústria, com 2.253, e Relações Institucionais, com 1.758. E todas as áreas da lista ganharam contatos qualificados."</p>
       <p class="cue">Clique 2: o pódio dos grupos (MANTs).</p>
-      <p>"Entre os grupos, o campeão foi o dos inscritos no Congresso de Inovação de 2023, com 4.288 contatos. Em segundo, a lista de contatos inativos do Rel. Mercado, com 3.353. Em terceiro, os Representantes de Inovação, com 2.118. Reparem: inovação, o tema do evento da Carla, aparece de novo."</p>
+      <p>"Entre os grupos, o campeão foi o dos inscritos no Congresso de Inovação de 2023, com 4.288 contatos. Em segundo, os contatos inativados por falta de atualização, com 3.353. Em terceiro, os Representantes de Inovação, com 2.118. Reparem: inovação, o tema do evento da Carla, aparece de novo."</p>
       <p class="cue">Clique 3: o público prioritário.</p>
       <p>"E um destaque: o MEI, a Mobilização Empresarial pela Inovação, público prioritário no nosso mapa, ganhou 1.076 contatos qualificados."</p>
-      <p class="cue">Gancho para o próximo slide: "E, com o Roberto atualizado, olha o que fica possível…"</p>
+      <p class="cue">Gancho para o próximo slide: "E quem são as pessoas que dizem 'vou!' para os nossos eventos?"</p>
       <p class="cue">Se perguntarem: MANT-0472, MANT-0420, MANT-0401 e MANT-0379 (MEI). A base é de 20.035 contatos únicos qualificados.</p>
+    </div>
+  </section>
+
+  <!-- DIAGNÓSTICO DE LEADS -->
+  <section class="slide bg-navy s-ldg" data-stage="3" data-hud="dark" data-act="Diagnóstico de leads">
+    <div class="lg-head">
+      <div class="kicker">Diagnóstico de leads · 2025 e 1º semestre de 2026</div>
+      <h2>Diagnóstico de leads gerados no CRM</h2>
+    </div>
+    <div class="lg-hero" data-step="1">
+      <span class="lg-hic"><svg class="i"><use href="#thumb"/></svg></span>
+      <small>Quem disse “vou!”</small>
+      <b data-count="35787">35.787</b><span class="lg-u">registros de inscrição</span>
+      <i class="lg-sep"></i>
+      <b data-count="85">85</b><span class="lg-u">eventos distintos</span>
+      <p>Cada inscrição é um lead: alguém que disse “vou!”.</p>
+    </div>
+    <div class="lg-grid"><div class="lg-c c1" data-step="2"><span class="lg-ic"><svg class="i"><use href="#sync"/></svg></span><small>Segundo encontro</small><b data-count="2899">2.899</b><span class="lg-t">pessoas participaram de mais de um evento</span><em class="lg-pct">voltaram para outro encontro</em></div><div class="lg-c c2" data-step="2"><span class="lg-ic"><svg class="i"><use href="#star"/></svg></span><small>Os encontros mais disputados</small><b data-count="20002">20.002</b><span class="lg-t">inscrições nos cinco principais eventos</span><div class="lg-bar"><i style="--w:55.9%"></i></div><em class="lg-pct">55,9% de todos os registros</em></div><div class="lg-c c3" data-step="3"><span class="lg-ic"><svg class="i"><use href="#badge"/></svg></span><small>Perfil completo</small><b data-count="30966">30.966</b><span class="lg-t">registros com CPF</span><div class="lg-bar"><i style="--w:86.5%"></i></div><em class="lg-pct">86,5% dos registros</em></div><div class="lg-c c4" data-step="3"><span class="lg-ic"><svg class="i"><use href="#mobile"/></svg></span><small>Pronto para conversar</small><b data-count="24734">24.734</b><span class="lg-t">registros com telefone celular</span><div class="lg-bar"><i style="--w:69.1%"></i></div><em class="lg-pct">69,1%: quase 7 em cada 10</em></div></div>
+    <div class="notes">
+      <p class="cue">Clique 1: o total. Clique 2: quem voltou e os eventos mais concorridos. Clique 3: os dados que vêm junto.</p>
+      <p>"E quem são as pessoas que dizem 'vou!' para os nossos eventos? Fizemos um diagnóstico dos leads gerados no CRM, em 2025 e no primeiro semestre de 2026. Lead é quem demonstrou interesse: no nosso app, é quem curtiu de volta."</p>
+      <p>"Foram 35.787 registros de inscrição, em 85 eventos diferentes."</p>
+      <p>"2.899 pessoas participaram de mais de um evento: depois do primeiro encontro, quiseram outro. E só os cinco principais eventos reuniram 20.002 inscrições, mais da metade de tudo."</p>
+      <p>"E os dados vêm junto: 30.966 registros têm CPF, 86,5%, e 24.734 têm celular, quase sete em cada dez."</p>
+      <p>"E, com o Roberto atualizado e o celular no cadastro, olha o que fica possível…"</p>
     </div>
   </section>
 
@@ -3777,7 +3864,7 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
   }
   // itens de cada slide entram sozinhos, em sequência automática; um clique por slide
   const MANUAL=['s-open','s-video','s-game'];
-  const AUTO_MS={'s-map':420,'s-chaos':480,'s-disc':800,'s-eco':420,'s-manif':850,'s-nums':1100,'s-n26':1100,'s-n26b':900,'s-diag':1000,'s-tqcr':1100,'s-sac':1000,'s-ev':900,'s-lead':700,'s-tqarea':900,'s-jor':850,'s-flow':650,'s-types':500,'s-cx':550,'s-hook':1100,'s-qual':450,'s-wa':1700,'s-pub':320,'s-pub2':900,'s-rank':800,'s-intra':800,'s-pat':320,'s-you':900,'s-team':900,'s-qr':450,'s-fin':3400,'s-tut':700};
+  const AUTO_MS={'s-map':420,'s-chaos':480,'s-disc':800,'s-eco':420,'s-manif':850,'s-nums':1100,'s-n26':1100,'s-n26b':900,'s-diag':1000,'s-tqcr':1100,'s-sac':1000,'s-ev':900,'s-ldg':900,'s-lead':700,'s-tqarea':900,'s-jor':850,'s-flow':650,'s-types':500,'s-cx':550,'s-hook':1100,'s-qual':450,'s-wa':1700,'s-pub':320,'s-pub2':900,'s-rank':800,'s-intra':800,'s-pat':320,'s-you':900,'s-team':900,'s-qr':450,'s-fin':3400,'s-tut':700};
   const AUTO_FIRST={'s-wa':1400};
   const AUTO_HOLD={'s-qual':{1:4600},'s-hook':{1:1900},'s-disc':{1:1300}};
   const isAuto=s=>s.classList.contains('s-wa');

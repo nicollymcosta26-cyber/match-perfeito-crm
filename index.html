@@ -839,7 +839,7 @@ const ALL_PROFILES = [
   {n:'Marlene Siqueira',a:52,r:'Diretora de Inovação',org:'Indústria de cosméticos (saiu em 2018)',d:'a 1 brigadeiro de distância',
    bio:'O CRM jura que ainda sou diretora. Saí em 2018 e hoje só inovo no recheio. Aceito encomendas, não convites.',tags:['Brigadeiro gourmet','Ex-diretora','Encomendas'],m:false,
    warn:'⚠️ E-mail devolvido na última campanha', old:true,
-   why:'O cargo parece perfeito, mas o cadastro está desatualizado: ela saiu da empresa em 2018 e o e-mail voltou. Perfil desatualizado não dá match: hora de telequalificar.',
+   why:'O cargo parece perfeito, mas o cadastro está desatualizado: ela saiu da empresa em 2018 e o e-mail voltou. Perfil desatualizado não dá match: hora de qualificar o contato.',
    av:{skin:'#C98E62',hair:'bob',hc:'#6B2F25',earrings:'#F5C04A',cloth:'tshirt',cc:'#E36A80',bg:['#FFD3DC','#B9566F'],icon:'sweet',scene:'postits'}},
   {n:'Teste Teste',a:null,r:'Cargo: teste',org:'Empresa Teste Ltda.',d:'a 1 Ctrl+Z de distância',
    bio:'Fui criado em 2014 para testar o CRM e ninguém teve coragem de me apagar. E-mail: teste@teste.com.',tags:['Não apagar','Teste','asdfgh'],m:false,
@@ -858,8 +858,8 @@ const ALL_PROFILES = [
    why:'Engajamento alto não é afinidade com o tema: ele abre tudo, mas o assunto dele é gestão de pessoas, não IA na indústria.',
    av:{skin:'#E8B894',hair:'curly',hc:'#3A2618',glasses:'#1B2540',cloth:'cardigan',cc:'#6F81A0',cc2:'#FFFFFF',bg:['#FFE3B0','#D98A3A'],icon:'mail',scene:'office'}},
   {n:'Paulo Teixeira',a:54,r:'Diretor Industrial',org:'Indústria de embalagens',d:'a 1 ligação de distância',
-   bio:'Era gerente, virei diretor e troquei de telefone. A telequalificação me achou e atualizou tudo. Agora quero IA na linha de produção.',tags:['IA na produção','Competitividade','Automação'],m:true,
-   warn:'✅ Perfil verificado por telequalificação em 2026', wk:'ok',
+   bio:'Era gerente, virei diretor e troquei de telefone. A qualificação de contatos me achou e atualizou tudo. Agora quero IA na linha de produção.',tags:['IA na produção','Competitividade','Automação'],m:true,
+   warn:'✅ Perfil verificado pela Qualificação de Contatos em 2026', wk:'ok',
    why:'Cargo estratégico, interesse em IA e cadastro confirmado: o perfil que todo convite quer encontrar.',
    av:{skin:'#8D5A3B',hair:'short',hc:'#BFC3C9',beard:'stubble',cloth:'suit',cc:'#1B2540',cc2:'#FFFFFF',tie:'#00C2D7',bg:['#7FE0EE','#163E98'],icon:'gear',scene:'blueprint'}},
   {n:'Luciana Prates',a:41,r:'Diretora de Inovação',org:'Indústria química',d:'a 1 descadastro de distância',
@@ -875,7 +875,7 @@ const PROFILES = ['Juliana Prado','Lipe Trends','Helena Costa','Marlene Siqueira
 const HELENA = PROFILES.findIndex(p => p.n === 'Helena Costa');
 
 /* Chat com a contato (Helena). Segue o fio do roteiro (Análise → Planejamento → roteiro do encontro → base atualizada → Execução → ordem do date)
-   e, em cada passo, revisa um conceito da apresentação (relevância, planejamento com antecedência, público e régua, telequalificação, canais e formulário, mensuração).
+   e, em cada passo, revisa um conceito da apresentação (relevância, planejamento com antecedência, público e régua, qualificação de contatos, canais e formulário, mensuração).
    o: [mensagem da área, [respostas da Helena]]; c: certa; ord: ordem na tela; bridge: como ela retoma o rumo quando a resposta erra */
 const CHAT = [
   {t:'Análise',
