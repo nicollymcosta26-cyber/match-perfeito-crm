@@ -2813,7 +2813,7 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
   </section>
 
   <!-- 15b TELEQUALIFICAÇÃO: ONDE ATUAMOS -->
-  <section class="slide bg-paper s-tqarea" data-cut="curta" data-stage="3" data-hud="light" data-act="Telequalificação · onde atuamos">
+  <section class="slide bg-paper s-tqarea" data-stage="3" data-hud="light" data-act="Telequalificação · onde atuamos">
     <div class="ta-head">
       <div class="kicker">Telequalificação · onde atuamos</div>
       <h2>Para quem a telequalificação trabalhou</h2>
@@ -3188,14 +3188,12 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
 </div>
 
 <div id="notes"><h5 id="nh">Roteiro do narrador</h5><div id="nb"></div></div>
-<div id="help"><div><b>Atalhos</b>→ · espaço · Page Down: avançar<br>← · Page Up: voltar<br>F: tela cheia<br>N: mostrar ou esconder o roteiro do narrador<br>A: modo automático (para gravar em vídeo)<br>Home / End: início / fim<br>Clique na metade esquerda: voltar</div></div>
+<div id="help"><div><b>Atalhos</b>→ · espaço · Page Down: avançar<br>← · Page Up: voltar<br>F: tela cheia<br>N: mostrar ou esconder o roteiro do narrador<br>A: modo automático (para gravar em vídeo)<br>T: abre o telão do ranking numa nova aba<br>C: abre a área do administrador numa nova aba<br>Home / End: início / fim<br>Clique na metade esquerda: voltar</div></div>
 <div id="auto">AUTO</div>
 
 <script>
 (function(){
   const stage=document.getElementById('stage');
-  /* versão curta: com ?curta no endereço, os slides marcados com data-cut saem da apresentação */
-  if(/[?&]curta\b/.test(location.search))document.querySelectorAll('.slide[data-cut]').forEach(e=>e.remove());
   const slides=[...document.querySelectorAll('.slide')];
   const hud=document.getElementById('hud'), act=document.getElementById('act'), count=document.getElementById('count'), bar=document.getElementById('bar');
   const nb=document.getElementById('nb'), nh=document.getElementById('nh');
@@ -3656,6 +3654,8 @@ body.zfit #stage{position:relative;left:auto;top:auto;transform:none}
     else if(k==='f'||k==='F'){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{});}catch(err){}}
     else if(k==='n'||k==='N')document.body.classList.toggle('show-notes');
     else if(k==='a'||k==='A')toggleAuto();
+    else if(k==='t'||k==='T')window.open('https://nicollymcosta26-cyber.github.io/match-perfeito-crm/?tela=ranking','telao');
+    else if(k==='c'||k==='C')window.open('https://nicollymcosta26-cyber.github.io/match-perfeito-crm/?tela=admin','controle');
     else if(k==='?'||k==='h'||k==='H')document.body.classList.toggle('show-help');
     else if(k==='Escape')document.body.classList.remove('show-help');
   });
