@@ -2228,6 +2228,20 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
 .s-sac .sc-m p{max-width:440px;font-size:21px}
 .s-sac .sc-neck{width:110px;height:70px;background:linear-gradient(180deg,#0b1f52,#162f6e)}
 .s-sac .sc-foot{width:300px;height:18px;border-radius:12px 12px 6px 6px;background:#0b1f52;box-shadow:0 20px 30px -16px rgba(8,30,90,.6)}
+
+/* SAC por e-mail */
+.s-sac .sc-top b{font-size:22px}
+.s-sac .sc-mails{padding:18px 22px;display:flex;flex-direction:column;gap:14px}
+.s-sac .sc-mail{padding:14px 18px 16px;border-radius:16px;background:#fff;box-shadow:0 10px 22px -16px rgba(8,30,90,.5)}
+.s-sac .sc-mail.rep{border-left:5px solid var(--brand);background:#f7fbff}
+.s-sac .sc-mh{display:flex;align-items:center;gap:12px}
+.s-sac .sc-mh .sc-av{width:40px;height:40px}
+.s-sac .sc-av.sac{display:grid;place-items:center;background:var(--brand);color:#fff;box-shadow:none}
+.s-sac .sc-av.sac svg{width:20px;height:20px;fill:currentColor}
+.s-sac .sc-mh b{display:block;font:800 19px/1.1 var(--body);color:var(--ink)}
+.s-sac .sc-mh small{display:block;margin-top:2px;font:600 15px/1.2 var(--body);color:var(--muted)}
+.s-sac .sc-mail p{margin-top:10px;font:500 19px/1.4 var(--body);color:var(--ink)}
+.s-sac .sc-reg{margin-top:2px}
 </style>
 </head>
 <body>
@@ -3063,21 +3077,21 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
     <div class="sc-left">
       <div class="kicker">No CRM também tem o SAC</div>
       <h2>E quando é o outro que puxa conversa?</h2>
-      <p class="sc-lead">O <b>SAC</b>, Serviço de Atendimento ao Cidadão, também está no CRM. Quem fala com a gente é atendido, e cada conversa vira histórico.</p>
+      <p class="sc-lead">O <b>SAC</b>, Serviço de Atendimento ao Cidadão, também está no CRM. Quem escreve para a gente recebe a resposta por e-mail, e cada conversa vira histórico.</p>
       <div class="sc-steps">
-        <div class="sc-st" data-step="1"><span class="sc-n">1</span><div><b>Alguém puxa conversa</b><small>Um cidadão, uma empresa, um parceiro: uma dúvida, um pedido, uma sugestão.</small></div></div>
-        <div class="sc-st" data-step="2"><span class="sc-n">2</span><div><b>O SAC responde</b><small>O Serviço de Atendimento ao Cidadão atende pelo CRM.</small></div></div>
+        <div class="sc-st" data-step="1"><span class="sc-n">1</span><div><b>Alguém escreve para a gente</b><small>Um cidadão, uma empresa ou um parceiro manda um e-mail com uma dúvida, um pedido ou uma sugestão.</small></div></div>
+        <div class="sc-st" data-step="2"><span class="sc-n">2</span><div><b>O SAC responde por e-mail</b><small>O Serviço de Atendimento ao Cidadão responde pelo CRM.</small></div></div>
         <div class="sc-st" data-step="3"><span class="sc-n">3</span><div><b>Tudo vira histórico</b><small>O atendimento fica registrado no CRM e ajuda a conhecer melhor cada pessoa.</small></div></div>
       </div>
     </div>
     <div class="sc-pc" aria-hidden="true">
       <div class="sc-mon">
         <div class="sc-win">
-          <div class="sc-bar"><i></i><i></i><i></i><span>CRM · Atendimento ao Cidadão</span></div>
-          <div class="sc-top"><span class="sc-ic"><svg class="i"><use href="#phone"/></svg></span><div><b>SAC</b><small>Serviço de Atendimento ao Cidadão</small></div><em>Roberto · Indústria Beta</em></div>
-          <div class="sc-chat">
-            <div class="sc-m in" data-step="1" data-a="pop"><span class="sc-av" data-avatar="roberto"></span><p>Oi! Participei do evento de inovação. Onde encontro os materiais apresentados?</p></div>
-            <div class="sc-m out" data-step="2" data-a="pop"><p>Oi, Roberto! Aqui é o SAC. Acabamos de enviar o link para o seu e-mail.</p></div>
+          <div class="sc-bar"><i></i><i></i><i></i><span>CRM · SAC · Caixa de atendimento</span></div>
+          <div class="sc-top"><span class="sc-ic"><svg class="i"><use href="#mail"/></svg></span><div><b>Materiais do evento de inovação</b><small>SAC · Serviço de Atendimento ao Cidadão</small></div><em>2 e-mails</em></div>
+          <div class="sc-mails">
+            <div class="sc-mail" data-step="1" data-a="pop"><div class="sc-mh"><span class="sc-av" data-avatar="roberto"></span><div><b>Roberto Lima</b><small>Indústria Beta · para: SAC</small></div></div><p>Olá! Participei do evento de inovação. Onde encontro os materiais apresentados?</p></div>
+            <div class="sc-mail rep" data-step="2" data-a="pop"><div class="sc-mh"><span class="sc-av sac"><svg class="i"><use href="#mail"/></svg></span><div><b>SAC</b><small>para: Roberto Lima</small></div></div><p>Olá, Roberto! Segue o link com os materiais do evento. Qualquer dúvida, estamos à disposição.</p></div>
             <div class="sc-reg" data-step="3" data-a="pop"><svg class="i"><use href="#check"/></svg>Atendimento registrado no CRM</div>
           </div>
         </div>
@@ -3088,10 +3102,10 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
     <div class="notes">
       <p class="cue">Marcador no alto: etapa 5, relacionamento sério.</p>
       <p>"E relacionamento sério é via de mão dupla. Às vezes, é o outro que puxa conversa."</p>
-      <p class="cue">Clique 1: a mensagem do Roberto e o primeiro passo.</p>
-      <p>"Olhem o Roberto. Depois do evento, é ele que manda mensagem: quer os materiais que foram apresentados. Pode ser um cidadão, uma empresa ou um parceiro, com uma dúvida, um pedido ou uma sugestão."</p>
+      <p class="cue">Clique 1: o e-mail do Roberto e o primeiro passo.</p>
+      <p>"Olhem o Roberto. Depois do evento, é ele que escreve para a gente: manda um e-mail pedindo os materiais que foram apresentados. Pode ser um cidadão, uma empresa ou um parceiro, com uma dúvida, um pedido ou uma sugestão."</p>
       <p class="cue">Clique 2: a resposta do SAC.</p>
-      <p>"Quem responde é o SAC, o nosso Serviço de Atendimento ao Cidadão, que também está no CRM."</p>
+      <p>"Quem responde, por e-mail, é o SAC, o nosso Serviço de Atendimento ao Cidadão, que também está no CRM."</p>
       <p class="cue">Clique 3: o registro no CRM.</p>
       <p>"E o atendimento fica registrado. Na próxima conversa, a gente já conhece a história do Roberto: o que ele perguntou, do que ele precisou, como foi atendido."</p>
       <p class="cue">Clique 4: a frase.</p>
