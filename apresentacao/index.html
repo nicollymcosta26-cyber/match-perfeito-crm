@@ -2174,6 +2174,13 @@ body.ui-on #fsbtn{opacity:1;transform:none;pointer-events:auto}
 #fsbtn .co,body.is-fs #fsbtn .ex{display:none}
 body.is-fs #fsbtn .co{display:block}
 body.autoplay #fsbtn{display:none}
+
+/* botão de tela cheia, versão discreta: só o ícone, pequeno e translúcido */
+#fsbtn{right:14px;bottom:14px;width:38px;height:38px;padding:0;justify-content:center;gap:0;background:rgba(6,20,58,.28);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);backdrop-filter:blur(4px)}
+#fsbtn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#fsbtn svg{width:18px;height:18px;stroke-width:2.2}
+body.ui-on #fsbtn{opacity:.5}
+body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);box-shadow:none}
 </style>
 </head>
 <body>
@@ -3201,7 +3208,7 @@ body.autoplay #fsbtn{display:none}
 <div id="notes"><h5 id="nh">Roteiro do narrador</h5><div id="nb"></div></div>
 <div id="help"><div><b>Atalhos</b>→ · espaço · Page Down: avançar<br>← · Page Up: voltar<br>F: tela cheia<br>N: mostrar ou esconder o roteiro do narrador<br>A: modo automático (para gravar em vídeo)<br>Botão no canto inferior direito: tela cheia<br>T: abre o telão do ranking numa nova aba<br>C: abre a área do administrador numa nova aba<br>Home / End: início / fim<br>Clique na metade esquerda: voltar</div></div>
 <div id="auto">AUTO</div>
-<button id="fsbtn" type="button" aria-label="Entrar em tela cheia"><svg class="ex" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><svg class="co" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg><span>Tela cheia</span></button>
+<button id="fsbtn" type="button" aria-label="Entrar em tela cheia" title="Tela cheia"><svg class="ex" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><svg class="co" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg><span>Tela cheia</span></button>
 
 <script>
 (function(){
@@ -3665,7 +3672,7 @@ body.autoplay #fsbtn{display:none}
     else{const r=(de.requestFullscreen||de.webkitRequestFullscreen).call(de);if(r&&r.catch)r.catch(()=>{});}
   }catch(err){}}
   if(!(de.requestFullscreen||de.webkitRequestFullscreen))fsBtn.hidden=true;
-  function fsSync(){const on=!!fsEl();document.body.classList.toggle('is-fs',on);fsLbl.textContent=on?'Sair da tela cheia':'Tela cheia';fsBtn.setAttribute('aria-label',on?'Sair da tela cheia':'Entrar em tela cheia');}
+  function fsSync(){const on=!!fsEl();document.body.classList.toggle('is-fs',on);fsLbl.textContent=on?'Sair da tela cheia':'Tela cheia';fsBtn.setAttribute('aria-label',on?'Sair da tela cheia':'Entrar em tela cheia');fsBtn.title=on?'Sair da tela cheia':'Tela cheia';}
   document.addEventListener('fullscreenchange',fsSync);document.addEventListener('webkitfullscreenchange',fsSync);
   let uiT=null;
   function showUI(){document.body.classList.add('ui-on');clearTimeout(uiT);uiT=setTimeout(()=>{if(!fsBtn.matches(':hover'))document.body.classList.remove('ui-on');},2600);}
