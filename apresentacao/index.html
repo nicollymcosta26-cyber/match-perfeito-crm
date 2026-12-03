@@ -2265,12 +2265,16 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
 .s-n26 .gn-head h2{font-size:70px;line-height:1.02}
 .s-n26 .gn-kpis{position:absolute;left:120px;top:330px;width:960px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .s-n26 .gn-k{position:relative;height:200px;box-sizing:border-box;padding:20px 22px;border-radius:26px;color:#fff;display:flex;flex-direction:column;box-shadow:0 24px 44px -26px rgba(0,0,0,.65)}
-.s-n26 .gn-k.t1{background:linear-gradient(145deg,#3d7cf0,#2148a0)}
-.s-n26 .gn-k.t2{background:linear-gradient(145deg,#38c2f2,#1679c4)}
-.s-n26 .gn-k.t3{background:linear-gradient(145deg,#ff8395,#e0435c)}
-.s-n26 .gn-k.t4{background:linear-gradient(145deg,#2bc4b4,#0f8478)}
-.s-n26 .gn-k.t5{background:linear-gradient(145deg,#ffe07a,#ffb703);color:#3a2a00}
-.s-n26 .gn-k.t6{background:linear-gradient(145deg,#3fcf7d,#17864a)}
+.s-n26 .gn-k.t1{background:linear-gradient(145deg,#2b5fd0,#1b3a8a)}
+.s-n26 .gn-k.t2{background:linear-gradient(145deg,#2f7fe0,#1f58b8)}
+.s-n26 .gn-k.t3{background:linear-gradient(145deg,#2fa6e6,#1a78c4)}
+.s-n26 .gn-k.t4{background:linear-gradient(145deg,#2f7fe0,#1f58b8)}
+.s-n26 .gn-k.t5{background:linear-gradient(145deg,#2fa6e6,#1a78c4)}
+.s-n26 .gn-k.t6{background:linear-gradient(145deg,#2b5fd0,#1b3a8a)}
+.s-n26 .gn-k{border:1.5px solid rgba(255,255,255,.14)}
+.s-n26 .gn-cap{color:#cfeaff}
+.s-n26 .gn-k b em{color:#bfe6ff}
+.s-n26 .gn-k.t6 b{color:#ffe27a}
 .s-n26 .gn-ic{position:absolute;right:16px;top:16px;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.2);color:inherit}
 .s-n26 .gn-ic svg{width:24px;height:24px;fill:currentColor}
 .s-n26 .gn-cap{max-width:220px;font:800 16px/1.2 var(--body);letter-spacing:.02em;opacity:.95}
@@ -2366,18 +2370,34 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
 .s-ldg .lg-c > .lg-pct:last-child:not(.lg-bar + .lg-pct){margin-top:auto}
 
 .s-ldg .lg-c{border:0;box-shadow:0 24px 44px -26px rgba(0,0,0,.65)}
-.s-ldg .lg-c.c1{background:linear-gradient(145deg,#ff8395,#e0435c)}
-.s-ldg .lg-c.c2{background:linear-gradient(145deg,#2bc4b4,#0f8478)}
-.s-ldg .lg-c.c3{background:linear-gradient(145deg,#3fcf7d,#17864a)}
-.s-ldg .lg-c.c4{background:linear-gradient(145deg,#ffe07a,#ffb703);color:#3a2a00}
-.s-ldg .lg-c small,.s-ldg .lg-c .lg-pct{color:inherit;opacity:.95}
+.s-ldg .lg-c.c1{background:linear-gradient(145deg,#2f7fe0,#1f58b8)}
+.s-ldg .lg-c.c2{background:linear-gradient(145deg,#2fa6e6,#1a78c4)}
+.s-ldg .lg-c.c3{background:linear-gradient(145deg,#2fa6e6,#1a78c4)}
+.s-ldg .lg-c.c4{background:linear-gradient(145deg,#2f7fe0,#1f58b8)}
+.s-ldg .lg-c small{color:#cfeaff}
+.s-ldg .lg-c .lg-pct{color:#ffe27a}
+
 .s-ldg .lg-c b,.s-ldg .lg-c .lg-t{color:inherit}
 .s-ldg .lg-c{color:#fff}
 .s-ldg .lg-c .lg-ic{background:rgba(255,255,255,.22);color:inherit}
 .s-ldg .lg-c .lg-bar{background:rgba(255,255,255,.28)}
-.s-ldg .lg-c .lg-bar i{background:#fff}
-.s-ldg .lg-c.c4 .lg-bar{background:rgba(58,42,0,.18)}
-.s-ldg .lg-c.c4 .lg-bar i{background:#3a2a00}
+.s-ldg .lg-c .lg-bar i{background:linear-gradient(90deg,#ffb703,#ffe27a)}
+
+/* regras: pontos e regras rápidas */
+.s-tut .tt-left h2{font-size:96px}
+.s-tut .tc-pts{display:inline-block;width:max-content;margin-top:14px;padding:8px 16px;border-radius:999px;background:#ffe27a;color:#3a2a00;font:800 21px/1 var(--body);font-style:normal}
+.s-tut .tc.on .tc-pts{animation:ptsPop .6s cubic-bezier(.34,1.6,.5,1) .5s both}
+@keyframes ptsPop{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}
+.s-tut .tr-rules{gap:14px;margin-top:6px}
+.s-tut .tr2{display:flex;align-items:center;gap:20px;padding:16px 24px 16px 16px;border-radius:26px;background:#fff;box-shadow:0 22px 44px -30px rgba(8,30,90,.55)}
+.s-tut .tr2 b{display:block;font:800 27px/1.12 var(--display);letter-spacing:-.01em;color:var(--ink)}
+.s-tut .tr2 div > span{display:block;margin-top:4px;font:600 21px/1.3 var(--body);color:var(--muted)}
+.s-tut .tr2 em{font-style:normal;font-weight:800;color:#d93a55}
+.s-tut .tr2-b{flex:none;width:118px;height:80px;border-radius:22px;display:flex;align-items:center;justify-content:center;gap:4px;font:800 30px/1 var(--display);letter-spacing:-.02em}
+.s-tut .tr2-b svg{width:22px;height:22px;fill:currentColor;flex:none}
+.s-tut .tr2.sl .tr2-b{background:#ffe27a;color:#3a2a00}
+.s-tut .tr2.neg .tr2-b{background:#ffe1e6;color:#d93a55}
+.s-tut .tr2.win .tr2-b{background:var(--ice)}
 </style>
 </head>
 <body>
@@ -3378,8 +3398,9 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <h2>Como jogar</h2>
       <p class="tt-how"><svg class="i"><use href="#qr"/></svg><span>Leia o QR Code e jogue no celular.<br>Leva uns 5 minutos.</span></p>
       <div class="tr-rules">
-        <div class="tr-rule win" data-step="4"><span class="tr-ic"><span class="tr-pod"><i class="p2">2</i><i class="p1">1</i><i class="p3">3</i></span></span><div><b>Ganham os 3 com mais pontos</b><span>Cada acerto soma pontos.</span></div></div>
-        <div class="tr-rule alert" data-step="5" data-a="pop"><span class="tr-ic">💔</span><div><b>Não deixe passar o perfil imperdível</b><span>Se deixar, é <em>Game Over</em>. Dê seu super like nele!</span></div></div>
+        <div class="tr2 sl" data-step="4" data-a="pop"><span class="tr2-b"><svg class="i"><use href="#star"/></svg>+200</span><div><b>Super like no perfil imperdível</b><span>Você só tem um. Deixou passar? <em>Game over!</em></span></div></div>
+        <div class="tr2 neg" data-step="5" data-a="pop"><span class="tr2-b">−50</span><div><b>Like em contato desatualizado</b><span>Leia o perfil antes de curtir.</span></div></div>
+        <div class="tr2 win" data-step="6" data-a="pop"><span class="tr2-b"><span class="tr-pod"><i class="p2">2</i><i class="p1">1</i><i class="p3">3</i></span></span><div><b>Ganham as 3 maiores pontuações</b><span>Empatou? Vence quem decidiu mais rápido.</span></div></div>
       </div>
     </div>
     <div class="tt-deck">
@@ -3387,33 +3408,33 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
         <div class="tc-hero h1"><span class="tc-n">1</span>
           <div class="tv-pf"><span class="tv-av"><svg class="i"><use href="#person"/></svg></span><div class="tv-ch"><span class="on2"><svg class="i"><use href="#check"/></svg>setor</span><span class="on2"><svg class="i"><use href="#check"/></svg>cargo</span></div></div>
           <span class="tc-stamp">FILTROS</span></div>
-        <div class="tc-info"><small>Etapa 1</small><b>Filtros</b><p>Escolha o público certo para o evento.</p></div>
+        <div class="tc-info"><small>Etapa 1</small><b>Filtros</b><p>Escolha o público certo para o evento.</p><em class="tc-pts">+100 por acerto</em></div>
         <div class="tc-act"><span class="x"><svg class="i"><use href="#x"/></svg></span><span class="h"><svg class="i"><use href="#heart"/></svg></span></div>
       </div>
       <div class="tc" data-step="2" style="--rot:0deg">
         <div class="tc-hero h2"><span class="tc-n">2</span>
           <div class="tv-like"><span class="lk"><svg class="i"><use href="#heart"/></svg></span></div>
           <span class="tc-stamp">MATCH</span></div>
-        <div class="tc-info"><small>Etapa 2</small><b>Perfis</b><p>Dê like em quem combina com o evento.</p></div>
+        <div class="tc-info"><small>Etapa 2</small><b>Perfis</b><p>Dê like em quem combina com o evento.</p><em class="tc-pts">+100 por like certo</em></div>
         <div class="tc-act"><span class="x"><svg class="i"><use href="#x"/></svg></span><span class="h"><svg class="i"><use href="#heart"/></svg></span></div>
       </div>
       <div class="tc" data-step="3" style="--rot:2.5deg">
         <div class="tc-hero h3"><span class="tc-n">3</span>
           <div class="tv-chat"><span class="b1"></span><div class="o4"><span>A</span><span class="ok">B</span><span>C</span><span>D</span></div></div>
           <span class="tc-stamp">CHAT</span></div>
-        <div class="tc-info"><small>Etapa 3</small><b>Chat</b><p>Escolha a melhor resposta para o seu match.</p></div>
+        <div class="tc-info"><small>Etapa 3</small><b>Chat</b><p>Escolha a melhor resposta para o seu match.</p><em class="tc-pts">+200 por acerto</em></div>
         <div class="tc-act"><span class="x"><svg class="i"><use href="#x"/></svg></span><span class="h"><svg class="i"><use href="#heart"/></svg></span></div>
       </div>
     </div>
     <div class="notes">
-      <p class="cue">Cliques 1, 2 e 3: uma etapa por clique. Clique 4: quem ganha. Clique 5: o perfil imperdível. Os detalhes da pontuação ficam na fala, não na tela.</p>
-      <p>"Antes de jogar, as regras. Vocês vão ler o QR Code e jogar direto pelo celular. A dinâmica dura, em média, cinco minutos."</p>
-      <p>"Primeira etapa, os filtros: vocês escolhem o tipo de empresa, a área e o cargo de quem tem tudo a ver com o objetivo do evento."</p>
-      <p>"Segunda etapa, os perfis: leiam as descrições e deem like nos perfis que mais combinam com o evento. Cuidado com contato desatualizado: like nele tira 50 pontos."</p>
-      <p>"Terceira etapa, o chat: vocês conversam com o seu match e escolhem a melhor resposta entre quatro opções para convencê-lo a comparecer ao evento. Aqui cada acerto vale o dobro: 200 pontos."</p>
-      <p>"Ganham as três maiores pontuações. Filtros e perfis valem 100 pontos por acerto, e cada acerto no chat vale 200. O super like no perfil certo dá mais 200, e like em contato desatualizado tira 50. Se empatar, vence quem decidiu mais rápido: o relógio só corre enquanto vocês decidem, então podem ler as explicações com calma. Só a primeira partida conta."</p>
-      <p>"Quando eu encerrar a rodada, vocês vão ver uma contagem regressiva no celular. No zero, vale o que vocês tiverem feito até ali, e o telão revela o pódio."</p>
-      <p>"E atenção: na etapa dos perfis existe um perfil altamente qualificado que vocês não podem deixar passar. Se deixarem, é game over! E cada um tem um único super like: quem usar nesse perfil ganha 200 pontos de bônus. Prontos? Na próxima tela está o QR Code."</p>
+      <p class="cue">Cliques 1, 2 e 3: uma etapa por clique, cada uma com quanto vale. Clique 4: o super like e o game over. Clique 5: o like em contato desatualizado. Clique 6: o pódio e o desempate.</p>
+      <p>"Vocês vão ler o QR Code e jogar direto pelo celular. Leva uns cinco minutos."</p>
+      <p>"Primeiro, os filtros: escolham empresa, área e cargo de quem tem tudo a ver com o evento. Cada acerto, 100 pontos."</p>
+      <p>"Depois, os perfis: deem like em quem combina e passem quem não combina. Também 100 por acerto."</p>
+      <p>"Por fim, o chat: escolham a melhor resposta para convencer o seu match a ir ao evento. Aqui vale o dobro: 200 por acerto."</p>
+      <p>"Agora, três regrinhas. Tem um perfil altamente qualificado que vocês não podem deixar passar: se deixarem, é game over! E cada um tem um único super like: quem usar nesse perfil ganha mais 200."</p>
+      <p>"Cuidado com contato desatualizado: like nele tira 50 pontos. Leiam o perfil antes de curtir."</p>
+      <p>"Ganham as três maiores pontuações. Se empatar, vence quem decidiu mais rápido. O relógio para enquanto vocês leem as explicações, então leiam com calma. Só a primeira partida conta. Prontos? Na próxima tela está o QR Code."</p>
     </div>
   </section>
 
