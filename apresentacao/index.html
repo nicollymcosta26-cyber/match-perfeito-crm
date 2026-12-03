@@ -2181,6 +2181,37 @@ body.autoplay #fsbtn{display:none}
 #fsbtn svg{width:18px;height:18px;stroke-width:2.2}
 body.ui-on #fsbtn{opacity:.5}
 body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);box-shadow:none}
+
+/* SAC: quando o outro puxa conversa */
+.s-sac .sc-left{position:absolute;left:120px;top:146px;width:1010px;display:flex;flex-direction:column;gap:20px}
+.s-sac .sc-left h2{font-size:68px;line-height:1.03}
+.s-sac .sc-lead{font:500 27px/1.42 var(--body);color:var(--muted);max-width:960px}
+.s-sac .sc-lead b{color:var(--brand)}
+.s-sac .sc-steps{margin-top:8px;display:flex;flex-direction:column;gap:16px}
+.s-sac .sc-st{display:flex;align-items:center;gap:22px;padding:18px 26px 18px 18px;border-radius:24px;background:#fff;box-shadow:0 20px 40px -30px rgba(8,30,90,.55)}
+.s-sac .sc-n{flex:none;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;background:var(--ice);color:var(--brand);font:800 28px/1 var(--display)}
+.s-sac .sc-st.on .sc-n{background:var(--brand);color:#fff}
+.s-sac .sc-st b{display:block;font:800 29px/1.1 var(--display);letter-spacing:-.01em;color:var(--ink)}
+.s-sac .sc-st small{display:block;margin-top:6px;font:500 21px/1.35 var(--body);color:var(--muted)}
+.s-sac .sc-phone{position:absolute;right:150px;top:150px;width:470px;height:790px;border-radius:52px;background:#0b1f52;padding:16px;box-shadow:0 40px 80px -36px rgba(8,30,90,.75)}
+.s-sac .sc-phone::before{content:"";position:absolute;inset:16px;border-radius:38px;background:linear-gradient(180deg,#eef6ff,#dcecfb)}
+.s-sac .sc-top{position:relative;display:flex;align-items:center;gap:14px;margin:0;padding:26px 24px 18px;border-radius:38px 38px 0 0;background:var(--brand);color:#fff}
+.s-sac .sc-ic{flex:none;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18)}
+.s-sac .sc-ic svg{width:26px;height:26px;fill:currentColor}
+.s-sac .sc-top b{display:block;font:800 26px/1 var(--display)}
+.s-sac .sc-top small{display:block;margin-top:4px;font:600 16px/1.2 var(--body);opacity:.85}
+.s-sac .sc-chat{position:relative;padding:24px 20px;display:flex;flex-direction:column;gap:18px}
+.s-sac .sc-m{display:flex;align-items:flex-end;gap:10px}
+.s-sac .sc-m p{max-width:330px;padding:16px 18px;border-radius:22px;font:500 21px/1.38 var(--body)}
+.s-sac .sc-m.in p{background:#fff;color:var(--ink);border-bottom-left-radius:6px;box-shadow:0 10px 20px -16px rgba(8,30,90,.5)}
+.s-sac .sc-m.out{justify-content:flex-end}
+.s-sac .sc-m.out p{background:var(--brand);color:#fff;border-bottom-right-radius:6px}
+.s-sac .sc-av{flex:none;width:46px;height:46px;border-radius:50%;overflow:hidden;background:#fff;box-shadow:0 0 0 3px #fff}
+.s-sac .sc-av svg{width:100%;height:100%;display:block}
+.s-sac .sc-reg{align-self:center;display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;background:#1f9d63;color:#fff;font:800 19px/1 var(--body);box-shadow:0 12px 24px -14px rgba(15,92,56,.7)}
+.s-sac .sc-reg svg{width:22px;height:22px;fill:currentColor}
+.s-sac .sc-end{position:absolute;left:120px;bottom:64px;padding:16px 28px;border-radius:999px;background:var(--navy);color:#fff;font:600 28px/1 var(--body)}
+.s-sac .sc-end b{color:#8fdcff;font-weight:800}
 </style>
 </head>
 <body>
@@ -3011,6 +3042,41 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
     </div>
   </section>
 
+  <!-- 19a SAC: QUANDO O OUTRO PUXA CONVERSA -->
+  <section class="slide bg-paper s-sac" data-stage="5" data-hud="light" data-act="SAC · Atendimento ao Cidadão">
+    <div class="sc-left">
+      <div class="kicker">No CRM também tem o SAC</div>
+      <h2>E quando é o outro que puxa conversa?</h2>
+      <p class="sc-lead">O <b>SAC</b>, Serviço de Atendimento ao Cidadão, também está no CRM. Quem fala com a gente é atendido, e cada conversa vira histórico.</p>
+      <div class="sc-steps">
+        <div class="sc-st" data-step="1"><span class="sc-n">1</span><div><b>Alguém puxa conversa</b><small>Um cidadão, uma empresa, um parceiro: uma dúvida, um pedido, uma sugestão.</small></div></div>
+        <div class="sc-st" data-step="2"><span class="sc-n">2</span><div><b>O SAC responde</b><small>O Serviço de Atendimento ao Cidadão atende pelo CRM.</small></div></div>
+        <div class="sc-st" data-step="3"><span class="sc-n">3</span><div><b>Tudo vira histórico</b><small>O atendimento fica registrado no CRM e ajuda a conhecer melhor cada pessoa.</small></div></div>
+      </div>
+    </div>
+    <div class="sc-phone" aria-hidden="true">
+      <div class="sc-top"><span class="sc-ic"><svg class="i"><use href="#phone"/></svg></span><div><b>SAC</b><small>Serviço de Atendimento ao Cidadão</small></div></div>
+      <div class="sc-chat">
+        <div class="sc-m in" data-step="1" data-a="pop"><span class="sc-av" data-avatar="roberto"></span><p>Oi! Participei do evento de inovação. Onde encontro os materiais apresentados?</p></div>
+        <div class="sc-m out" data-step="2" data-a="pop"><p>Oi, Roberto! Aqui é o SAC. Acabamos de enviar o link para o seu e-mail.</p></div>
+        <div class="sc-reg" data-step="3" data-a="pop"><svg class="i"><use href="#check"/></svg>Atendimento registrado no CRM</div>
+      </div>
+    </div>
+    <div class="sc-end" data-step="4"><b>Relacionamento sério</b> é via de mão dupla.</div>
+    <div class="notes">
+      <p class="cue">Marcador no alto: etapa 5, relacionamento sério.</p>
+      <p>"E relacionamento sério é via de mão dupla. Às vezes, é o outro que puxa conversa."</p>
+      <p class="cue">Clique 1: a mensagem do Roberto e o primeiro passo.</p>
+      <p>"Olhem o Roberto. Depois do evento, é ele que manda mensagem: quer os materiais que foram apresentados. Pode ser um cidadão, uma empresa ou um parceiro, com uma dúvida, um pedido ou uma sugestão."</p>
+      <p class="cue">Clique 2: a resposta do SAC.</p>
+      <p>"Quem responde é o SAC, o nosso Serviço de Atendimento ao Cidadão, que também está no CRM."</p>
+      <p class="cue">Clique 3: o registro no CRM.</p>
+      <p>"E o atendimento fica registrado. Na próxima conversa, a gente já conhece a história do Roberto: o que ele perguntou, do que ele precisou, como foi atendido."</p>
+      <p class="cue">Clique 4: a frase.</p>
+      <p>"Relacionamento sério é via de mão dupla: a gente procura, e também é procurado."</p>
+    </div>
+  </section>
+
 
   <!-- 18 PROTAGONISTA -->
   <section class="slide bg-navy s-you" data-stage="5" data-hud="dark" data-act="O protagonista">
@@ -3022,7 +3088,7 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <p>Cada campanha, cada contato atualizado e cada resultado de 2026 tem a marca do trabalho de vocês. É um orgulho fazer o CRM acontecer ao lado de cada área.</p>
     </div>
     <div class="notes">
-      <p>"A Carla encontrou o Roberto. O perfil foi atualizado, a conversa aconteceu, o encontro também, e a relação continua. Mas quem fez tudo isso acontecer?"</p>
+      <p>"A Carla encontrou o Roberto. O perfil foi atualizado, a conversa aconteceu, o encontro também, a relação continua e, quando o Roberto precisou, foi atendido. Mas quem fez tudo isso acontecer?"</p>
       <p class="cue">Pausa. Clique: "Você!" aparece no centro. Aponte para a plateia.</p>
       <p>"Você!"</p>
       <p class="cue">Um clique por papel: a linha sai do "Você!", o papel aparece e o centro pulsa. Fale cada um enquanto ele aparece.</p>
@@ -3064,7 +3130,7 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
       <p class="cue">Clique: Campanhas e a estagiária de dados.</p>
       <p>"Nas Campanhas, a Ane, a Leilane e a Nicolly. E a Letícia, nossa estagiária de dados."</p>
       <p class="cue">Clique: SAC e Publicações.</p>
-      <p>"A gerência também cuida do SAC, o Serviço de Atendimento ao Cidadão, e da inserção de publicações no Portal da Indústria. Precisou? É só chamar a gente."</p>
+      <p>"A gerência também cuida do SAC, o Serviço de Atendimento ao Cidadão que vocês acabaram de ver, e da inserção de publicações no Portal da Indústria. Precisou? É só chamar a gente."</p>
       <p>"E agora: será que vocês também são um match perfeito com o CRM? Vamos colocar isso à prova."</p>
     </div>
   </section>
@@ -3580,7 +3646,7 @@ body.ui-on #fsbtn:hover,#fsbtn:focus-visible{opacity:1;background:var(--brand);b
   }
   // itens de cada slide entram sozinhos, em sequência automática; um clique por slide
   const MANUAL=['s-open','s-video','s-game'];
-  const AUTO_MS={'s-map':420,'s-chaos':480,'s-disc':800,'s-eco':420,'s-manif':850,'s-nums':1100,'s-n26':1100,'s-n26b':900,'s-diag':1000,'s-tqcr':1100,'s-lead':700,'s-tqarea':900,'s-jor':850,'s-flow':650,'s-types':500,'s-cx':550,'s-hook':1100,'s-qual':450,'s-wa':1700,'s-pub':320,'s-pub2':900,'s-rank':800,'s-intra':800,'s-pat':320,'s-you':900,'s-team':900,'s-qr':450,'s-fin':3400,'s-tut':700};
+  const AUTO_MS={'s-map':420,'s-chaos':480,'s-disc':800,'s-eco':420,'s-manif':850,'s-nums':1100,'s-n26':1100,'s-n26b':900,'s-diag':1000,'s-tqcr':1100,'s-sac':1000,'s-lead':700,'s-tqarea':900,'s-jor':850,'s-flow':650,'s-types':500,'s-cx':550,'s-hook':1100,'s-qual':450,'s-wa':1700,'s-pub':320,'s-pub2':900,'s-rank':800,'s-intra':800,'s-pat':320,'s-you':900,'s-team':900,'s-qr':450,'s-fin':3400,'s-tut':700};
   const AUTO_FIRST={'s-wa':1400};
   const AUTO_HOLD={'s-qual':{1:4600},'s-hook':{1:1900},'s-disc':{1:1300}};
   const isAuto=s=>s.classList.contains('s-wa');
